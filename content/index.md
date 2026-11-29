@@ -1,7 +1,7 @@
 ---
-title: 导航
+title:
 aliases:
 tags:
 description:
-permalink:
+permalink: ---
 ---
