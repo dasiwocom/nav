@@ -1,0 +1,6 @@
+- id: notes
+  name: 笔记工具
+- id: cloud
+  name: 云服务
+- id: linux
+  name: Linux 发行版
