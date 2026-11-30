@@ -9,11 +9,12 @@ function logo(link) {
   return '<span class="logo has-image" aria-hidden="true"><span>' + initial + '</span>' + image + '</span>';
 }
 
-function external(link, label, iconOnly = false) {
+function external(link, label, iconOnly = false, className = '') {
   const target = link.open === 'new-tab' ? ' target="_blank" rel="noopener noreferrer"' : '';
   const icon = '<span class="arrow-icon" aria-hidden="true"></span>';
-  const attributes = iconOnly ? ' class="external-arrow" aria-label="' + escape(label) +
-    '" title="' + escape(label) + '"' : '';
+  const classes = [iconOnly ? 'external-arrow' : '', className].filter(Boolean).join(' ');
+  const attributes = (classes ? ' class="' + classes + '"' : '') +
+    (iconOnly ? ' aria-label="' + escape(label) + '" title="' + escape(label) + '"' : '');
   return '<a' + attributes + ' href="' + escape(link.url) + '"' + target + '>' + (iconOnly ? '' : escape(label) + ' ') + icon + '</a>';
 }
 
@@ -36,12 +37,18 @@ export function card(link, category) {
     '</div><div class="actions">' + rss(link) + external(link, '访问 ' + link.name + ' 官网', true) + '</div></div></article>';
 }
 
-export function detail(link) {
-  return '<article class="detail"><h1>' + logo(link) + escape(link.name) + '</h1>' +
-    (link.description?.trim() ? '<div class="description">' + escape(link.description.trim()) + '</div>' : '') +
-    (link.bodyHtml ? '<div class="prose">' + link.bodyHtml + '</div>' : '') +
-    '<div class="tags">' + link.tags.map(tag => '<a href="/?tag=' + encodeURIComponent(tag) + '">' +
-    escape(tag) + '</a>').join('') + '</div><div class="detail-actions">' + external(link, '访问网站') + rss(link) + '</div></article>';
+export function detail(link, category) {
+  const head = '<header class="detail-head"><h1>' + logo(link) + escape(link.name) + '</h1>' +
+    '<div class="detail-actions">' + rss(link) +
+    external(link, '访问网站', false, 'detail-visit') + '</div></header>';
+  const description = link.description?.trim() ? '<p class="description">' + escape(link.description.trim()) + '</p>' : '';
+  const body = link.bodyHtml ? '<div class="detail-body"><div class="prose">' + link.bodyHtml + '</div></div>' : '';
+  const tags = '<footer class="detail-tags"><div class="tags">' +
+    (category ? '<a class="detail-category" href="/?category=' + encodeURIComponent(category.id) + '#links">' +
+      '<span class="category-icon" aria-hidden="true"></span>' + escape(category.name) + '</a>' : '') +
+    link.tags.map(tag => '<a href="/?tag=' + encodeURIComponent(tag) + '"><span aria-hidden="true">#</span>' +
+      escape(tag) + '</a>').join('') + '</div></footer>';
+  return '<article class="detail">' + head + description + body + tags + '</article>';
 }
 
 export function page(site, title, content, home = false, description = site.description) {

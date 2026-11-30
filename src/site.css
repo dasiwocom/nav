@@ -43,7 +43,7 @@ html::-webkit-scrollbar,
   position: sticky;
   top: 12px;
   z-index: 3;
-  width: var(--page-width);
+  width: calc(var(--page-width) - 30px);
   margin: 12px auto;
   border: 1px solid transparent;
   border-radius: 13px;
@@ -142,10 +142,23 @@ h1 { font-size: clamp(29px, 4vw, 36px); font-weight: 730; letter-spacing: -.035e
 .actions { flex-wrap: nowrap; flex: none; gap: 6px; color: var(--muted); font-size: 13px; margin-left: auto; }
 .prose a { text-decoration: underline; text-underline-offset: 3px; }
 #empty { color: var(--muted); }
-.detail { margin-top: 16px; padding: clamp(22px, 4vw, 38px); }
-.detail > h1 { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; overflow-wrap: anywhere; }
-.description { color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere; margin-bottom: 18px; }
-.prose { overflow-wrap: anywhere; margin: 24px 0; }
+/* 文章页：与分类卡片同款外观 */
+.detail {
+  margin-top: 0;
+  padding: clamp(18px, 3vw, 30px);
+  background: rgb(255 255 255 / 86%);
+  border-color: transparent;
+  box-shadow: 0 2px 7px rgb(0 0 0 / 5%);
+}
+[data-theme="dark"] .detail { background: rgb(255 255 255 / 5%); }
+.detail-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.detail-head h1 { display: flex; align-items: center; gap: 12px; font-size: clamp(21px, 3vw, 27px); letter-spacing: -.02em; line-height: 1.3; margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.detail-head .logo { width: 42px; height: 42px; }
+.detail-actions { flex-wrap: nowrap; flex: none; margin-left: auto; }
+.detail-visit { display: inline-flex; align-items: center; gap: 7px; border-radius: 8px; background: var(--tint); color: var(--accent); padding: 9px 14px; font-weight: 650; font-size: 14px; white-space: nowrap; }
+.description { color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere; margin: 14px 0 0; }
+.detail-body { margin-top: 18px; padding-top: 18px; border-top: 1px solid color-mix(in srgb, var(--line) 45%, transparent); }
+.prose { overflow-wrap: anywhere; margin: 0; }
 .prose a { color: var(--accent); }
 .prose h1 { display: block; font-size: 26px; }
 .prose img { max-width: 100%; height: auto; }
@@ -154,8 +167,9 @@ h1 { font-size: clamp(29px, 4vw, 36px); font-weight: 730; letter-spacing: -.035e
 .prose blockquote { margin-inline: 0; padding-inline-start: 14px; border-left: 3px solid var(--line); color: var(--muted); }
 .prose table { display: block; overflow: auto; border-collapse: collapse; }
 .prose :is(td, th) { padding: 5px 10px; border: 1px solid var(--line); }
-.detail-actions { margin-top: 20px; gap: 14px; }
-.detail-actions a { border-radius: 8px; background: var(--tint); color: var(--accent); padding: 8px 13px; font-weight: 650; }
+.detail-tags { margin-top: 20px; padding-top: 14px; border-top: 1px solid color-mix(in srgb, var(--line) 45%, transparent); }
+.detail-tags .tags { gap: 8px; }
+.detail-category { display: inline-flex; align-items: center; gap: 5px; color: var(--accent); }
 .search-icon {
   position: relative;
   display: inline-block;
@@ -249,7 +263,7 @@ h1 { font-size: clamp(29px, 4vw, 36px); font-weight: 730; letter-spacing: -.035e
 .group-head h2 { margin: 0; font-size: 16px; line-height: 1.35; font-weight: 700; }
 .group-more { order: 2; flex: none; color: var(--muted); font-size: 12px; letter-spacing: .03em; }
 .group-more span { padding-inline-start: 2px; }
-.detail-main { min-width: 0; padding-block: 36px 64px; }
+.detail-main { min-width: 0; padding: 12px 15px 64px; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 .footer > div { display: flex; align-items: center; justify-content: space-between; min-height: 66px; gap: 16px; }
 .footer-brand { color: var(--ink); font-weight: 700; letter-spacing: .045em; }
@@ -285,7 +299,8 @@ h1 { font-size: clamp(29px, 4vw, 36px); font-weight: 730; letter-spacing: -.035e
 }
 @media (max-width: 600px) {
   .results { --columns: 1; width: calc(100% - 16px); }
-  .top { width: calc(100% - 16px); }
+  .detail-main { width: calc(100% - 16px); }
+  .top { width: calc(100% - 36px); }
   .top-inner { padding-inline: 12px; }
 }
 @media (max-width: 480px) {
@@ -300,4 +315,5 @@ h1 { font-size: clamp(29px, 4vw, 36px); font-weight: 730; letter-spacing: -.035e
   .banner { min-height: 300px; padding: calc(30px + var(--header) + 12px) 20px 30px; }
   .results { padding-block-start: 22px; }
   .link-group { padding: 10px; border-radius: 13px; }
+  .detail-main { padding-inline: 10px; }
 }

@@ -189,6 +189,8 @@ async function build() {
     });
     validate(!info || info.isDirectory() && !info.isSymbolicLink(), path, '输出位置必须是普通目录');
   }
+  await rm(staging, { recursive: true, force: true });
+  await rm(previous, { recursive: true, force: true });
   await mkdir(staging);
   let promoted = false;
   try {
@@ -224,7 +226,7 @@ async function build() {
       for (const link of category.links) {
         const folder = join(staging, ...link.route.split('/').filter(Boolean));
         await mkdir(folder, { recursive: true });
-        await writeFile(join(folder, 'index.html'), renderPage(basePath, site, link.name, detail(link), false, link.description), { flag: 'wx' });
+        await writeFile(join(folder, 'index.html'), renderPage(basePath, site, link.name, detail(link, category), false, link.description), { flag: 'wx' });
       }
     }
     let moved = false;
