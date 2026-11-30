@@ -43,7 +43,7 @@ html::-webkit-scrollbar,
   position: sticky;
   top: 12px;
   z-index: 3;
-  width: calc(var(--page-width) - 30px);
+  width: var(--page-width);
   margin: 12px auto;
   border: 1px solid transparent;
   border-radius: 13px;
@@ -263,7 +263,7 @@ h1 { font-size: clamp(29px, 4vw, 36px); font-weight: 730; letter-spacing: -.035e
 .group-head h2 { margin: 0; font-size: 16px; line-height: 1.35; font-weight: 700; }
 .group-more { order: 2; flex: none; color: var(--muted); font-size: 12px; letter-spacing: .03em; }
 .group-more span { padding-inline-start: 2px; }
-.detail-main { min-width: 0; padding: 12px 15px 64px; }
+.detail-main { min-width: 0; padding-block: 12px 64px; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 .footer > div { display: flex; align-items: center; justify-content: space-between; min-height: 66px; gap: 16px; }
 .footer-brand { color: var(--ink); font-weight: 700; letter-spacing: .045em; }
@@ -300,7 +300,7 @@ h1 { font-size: clamp(29px, 4vw, 36px); font-weight: 730; letter-spacing: -.035e
 @media (max-width: 600px) {
   .results { --columns: 1; width: calc(100% - 16px); }
   .detail-main { width: calc(100% - 16px); }
-  .top { width: calc(100% - 36px); }
+  .top { width: calc(100% - 16px); }
   .top-inner { padding-inline: 12px; }
 }
 @media (max-width: 480px) {
@@ -315,5 +315,4 @@ h1 { font-size: clamp(29px, 4vw, 36px); font-weight: 730; letter-spacing: -.035e
   .banner { min-height: 300px; padding: calc(30px + var(--header) + 12px) 20px 30px; }
   .results { padding-block-start: 22px; }
   .link-group { padding: 10px; border-radius: 13px; }
-  .detail-main { padding-inline: 10px; }
 }
