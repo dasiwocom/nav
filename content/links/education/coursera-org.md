@@ -4,15 +4,19 @@ url: https://www.coursera.org/
 open:
 tags: [学习资源]
 logo: attachments/logos/coursera-org.webp
-description: 访问Coursera查阅课程、学习资料和教育相关信息。
+description: Coursera是在线学习平台，支持专项学习与练习、视频课程等功能，适合补充专业知识、自学编程与设计。在Coursera官网可查看功能介绍、下载入口与使用说明。Coursera是常用的在线学习。
 rss:
 permalink:
 ---
 
-## 适合做什么
+## Coursera是什么
 
-Coursera 提供课程与学习资料，可以按主题查找教程，适合自学新技能或补充专业知识。
+Coursera属于在线学习平台，主要提供视频课程、学习进度管理等能力。很多用户用Coursera来补充专业知识，也可以通过它完成自学编程与设计。作为常见的在线学习，Coursera在易用性和功能覆盖上各有特点。
 
-## 从哪里开始
+## Coursera能做什么
 
-先按目标筛选课程并查看大纲，从入门内容开始。学习时配合练习巩固，遇到难点可结合课程评论或相关资料深入理解。
+日常使用中，Coursera可以胜任视频课程和学习进度管理。需要专项学习与练习时，Coursera也提供了对应入口。无论是补充专业知识还是自学编程与设计，都可以先在官网了解功能再决定是否深入使用。
+
+## 如何使用Coursera
+
+打开Coursera官网（https://www.coursera.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择网课平台时，可以结合自己的使用场景、平台支持和数据安全要求来判断。

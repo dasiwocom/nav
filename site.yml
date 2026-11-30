@@ -1,7 +1,8 @@
 # 站点名称用于页眉和浏览器标签页。
 name: LINKSSG
+baseUrl: https://nav.dasiwo.com
 homeTitle: 链接导航
-description: 按分类浏览与搜索收藏的网站。
+description: LINKSSG 导航站，按分类整理 AI 工具、笔记软件、在线工具、开发资源和实用网站，支持搜索与标签筛选，快速找到需要的网站。
 
 # 列表顺序决定首页的分类顺序。
 categories:

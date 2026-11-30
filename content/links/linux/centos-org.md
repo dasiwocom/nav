@@ -4,15 +4,19 @@ url: https://www.centos.org/
 open:
 tags: [Linux, 系统软件]
 logo: attachments/logos/centos-org.svg
-description: 访问CentOS，查看系统介绍、项目资料或发行信息。
+description: CentOS是Linux 发行版与操作系统，支持软件包管理、系统镜像下载等功能，适合搭建服务器、日常桌面使用。在CentOS官网可查看功能介绍、下载入口与使用说明。CentOS是常用的Linux。
 rss:
 permalink:
 ---
 
-## 适合做什么
+## CentOS是什么
 
-CentOS 是一个 Linux 发行版，提供系统镜像、安装文档和软件包，适合在桌面、服务器或虚拟机上部署使用。
+CentOS属于Linux 发行版与操作系统，主要提供软件包管理、社区文档支持等能力。很多用户用CentOS来搭建服务器，也可以通过它完成学习与实验。作为常见的Linux，CentOS在易用性和功能覆盖上各有特点。
 
-## 从哪里开始
+## CentOS能做什么
 
-先到官网下载对应架构的镜像并核对校验值，安装时按官方文档操作。装好后了解包管理器的用法，并通过安全公告跟踪系统更新。
+日常使用中，CentOS可以胜任软件包管理和社区文档支持。需要安装与升级时，CentOS也提供了对应入口。无论是搭建服务器还是学习与实验，都可以先在官网了解功能再决定是否深入使用。
+
+## 如何使用CentOS
+
+打开CentOS官网（https://www.centos.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。

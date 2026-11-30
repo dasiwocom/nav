@@ -51,13 +51,29 @@ export function detail(link, category) {
   return '<article class="detail">' + head + description + body + tags + '</article>';
 }
 
-export function page(site, title, content, home = false, description = site.description) {
+export function page(site, title, content, home = false, description = site.description, url = '/') {
   const siteName = escape(site.name);
-  const meta = description ? '<meta name="description" content="' + escape(description) + '">' : '';
+  const base = (site.baseUrl ?? '').replace(/\/$/, '');
+  const canonical = base ? base + (url === '/' ? '/' : url) : '';
+  const pageTitle = escape(title) + ' · ' + siteName;
+  const desc = description ? escape(description) : '';
+  const image = base ? base + (home ? '/images/home-banner.webp' : '/images/default-link-logo.png') : '';
+  const meta = (desc ? '<meta name="description" content="' + desc + '">' : '') +
+    (canonical ? '<link rel="canonical" href="' + canonical + '">' +
+      '<meta property="og:type" content="website">' +
+      '<meta property="og:site_name" content="' + siteName + '">' +
+      '<meta property="og:title" content="' + pageTitle + '">' +
+      (desc ? '<meta property="og:description" content="' + desc + '">' : '') +
+      '<meta property="og:url" content="' + canonical + '">' +
+      (image ? '<meta property="og:image" content="' + image + '">' : '') +
+      '<meta name="twitter:card" content="summary_large_image">' +
+      '<meta name="twitter:title" content="' + pageTitle + '">' +
+      (desc ? '<meta name="twitter:description" content="' + desc + '">' : '') +
+      (image ? '<meta name="twitter:image" content="' + image + '">' : '') : '');
   return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' +
     '<script>try{if(localStorage.getItem("linkssg-theme")==="dark")document.documentElement.dataset.theme="dark"}catch{}</script>' +
     '<style>html{background:#f4f4f4;color-scheme:light}html[data-theme="dark"]{background:#262626;color-scheme:dark}</style>' +
-    meta + '<title>' + escape(title) + ' · ' + siteName + '</title><link rel="preload" as="image" href="/images/lucide/moon.svg"><link rel="preload" as="image" href="/images/lucide/sun.svg"><link rel="stylesheet" href="/assets/site.css">' +
+    meta + '<title>' + pageTitle + '</title><link rel="preload" as="image" href="/images/lucide/moon.svg"><link rel="preload" as="image" href="/images/lucide/sun.svg"><link rel="stylesheet" href="/assets/site.css">' +
     '<script src="/assets/site.js" defer></script></head><body id="top"><header class="top"><div class="top-inner">' +
     '<a class="brand" href="/" aria-label="' + siteName + ' 首页">' + siteName + '</a>' +
     '<button id="theme" type="button" aria-label="切换深浅色" title="切换深浅色"><span class="theme-icon" aria-hidden="true"></span></button></div></header>' +

@@ -4,15 +4,19 @@ url: https://fedoraproject.org/
 open:
 tags: [Linux, 系统软件]
 logo: attachments/logos/fedoraproject-org.webp
-description: 访问Fedora，查看系统介绍、项目资料或发行信息。
+description: Fedora是Linux 发行版与操作系统，支持安装与升级、社区文档支持等功能，适合搭建服务器、日常桌面使用。在Fedora官网可查看功能介绍、下载入口与使用说明。Fedora是常用的Linux。
 rss:
 permalink:
 ---
 
-## 适合做什么
+## Fedora是什么
 
-Fedora 是一个 Linux 发行版，提供系统镜像、安装文档和软件包，适合在桌面、服务器或虚拟机上部署使用。
+Fedora属于Linux 发行版与操作系统，主要提供社区文档支持、系统镜像下载等能力。很多用户用Fedora来日常桌面使用，也可以通过它完成学习与实验。作为常见的Linux，Fedora在易用性和功能覆盖上各有特点。
 
-## 从哪里开始
+## Fedora能做什么
 
-先到官网下载对应架构的镜像并核对校验值，安装时按官方文档操作。装好后了解包管理器的用法，并通过安全公告跟踪系统更新。
+日常使用中，Fedora可以胜任社区文档支持和系统镜像下载。需要安装与升级时，Fedora也提供了对应入口。无论是日常桌面使用还是学习与实验，都可以先在官网了解功能再决定是否深入使用。
+
+## 如何使用Fedora
+
+打开Fedora官网（https://fedoraproject.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。

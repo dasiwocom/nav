@@ -160,8 +160,8 @@ async function loadContent(categories, config, images) {  validate(Array.isArray
   return categories;
 }
 
-function renderPage(basePath, ...options) {
-  const html = page(...options);
+function renderPage(basePath, site, title, content, home, description, url) {
+  const html = page(site, title, content, home, description, url);
   if (!basePath) return html;
   return html.replace(/<[a-z][^>]*>/gi, tag =>
     tag.replace(/(\s(?:href|src)=")\/(?!\/)/gi, (_, prefix) => prefix + basePath + '/'));
@@ -177,6 +177,8 @@ async function build() {
     config, 'homeTitle 必须是非空文本');
   validate(site.description === undefined || typeof site.description === 'string',
     config, 'description 必须是文本');
+  validate(site.baseUrl === undefined || typeof site.baseUrl === 'string' && /^https?:\/\/[^\s]+$/.test(site.baseUrl),
+    config, 'baseUrl 必须是 HTTP 或 HTTPS 地址');
   const homeTitle = site.homeTitle || '链接导航';
   const images = new Set(await listImages());
   const categories = await loadContent(site.categories, config, images);
@@ -221,12 +223,12 @@ async function build() {
     const results = '<div class="results" id="links">' +
       '<p id="empty"' + (groups ? ' hidden' : '') + '>' + (groups ? '没找到匹配的链接。' : '还没有收藏。') +
       '</p>' + groups + '</div>';
-    await writeFile(join(staging, 'index.html'), renderPage(basePath, site, homeTitle, banner + results, true), { flag: 'wx' });
+    await writeFile(join(staging, 'index.html'), renderPage(basePath, site, homeTitle, banner + results, true, site.description, '/'), { flag: 'wx' });
     for (const category of categories) {
       for (const link of category.links) {
         const folder = join(staging, ...link.route.split('/').filter(Boolean));
         await mkdir(folder, { recursive: true });
-        await writeFile(join(folder, 'index.html'), renderPage(basePath, site, link.name, detail(link, category), false, link.description), { flag: 'wx' });
+        await writeFile(join(folder, 'index.html'), renderPage(basePath, site, link.name, detail(link, category), false, link.description, link.route), { flag: 'wx' });
       }
     }
     let moved = false;
