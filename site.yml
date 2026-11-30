@@ -2,3 +2,12 @@
 name: LINKSSG
 homeTitle: 链接导航
 description: 按分类浏览与搜索收藏的网站。
+
+# 列表顺序决定首页的分类顺序。
+categories:
+  - id: notes
+    name: 笔记工具
+  - id: cloud
+    name: 云服务
+  - id: linux
+    name: Linux 发行版

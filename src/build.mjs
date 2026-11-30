@@ -1,5 +1,5 @@
 import { cp, lstat, mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
-import { join } from 'node:path';
+import { join, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
 import MarkdownIt from 'markdown-it';
@@ -9,7 +9,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const markdown = new MarkdownIt({ html: false });
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const segment = /^(?!con$|prn$|aux$|nul$|com[0-9]$|lpt[0-9]$)[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const reserved = new Set(['assets', 'logos', 'images']);
+const reserved = new Set(['assets', 'logos', 'images', 'attachments']);
 const fields = ['name', 'url', 'open', 'tags', 'logo', 'description', 'rss', 'permalink'];
 
 function validate(condition, source, message) {
@@ -38,10 +38,65 @@ async function yaml(file, frontmatter = false) {
   }
 }
 
-async function loadContent() {
-  const config = 'content/categories.yml';
-  const categories = await yaml(config);
-  validate(Array.isArray(categories), config, '需要分类列表');
+const attachmentFolder = 'content/attachments';
+const imageExtension = /\.(?:avif|gif|ico|jpe?g|png|svg|webp)$/i;
+
+async function listImages(folder = '') {
+  const entries = await readdir(join(root, attachmentFolder, folder), { withFileTypes: true }).catch(error => {
+    if (error.code === 'ENOENT' && !folder) return [];
+    throw error;
+  });
+  const images = [];
+  for (const entry of entries) {
+    if (entry.name.startsWith('.')) continue;
+    const path = posix.join(folder, entry.name);
+    if (entry.isDirectory()) images.push(...await listImages(path));
+    else if (entry.isFile() && imageExtension.test(entry.name)) images.push(path);
+  }
+  return images;
+}
+
+function attachmentUrl(value, env) {
+  const path = decodeURIComponent(value.split(/[?#]/, 1)[0]);
+  const vaultPath = path.startsWith('attachments/') ? path : posix.join(posix.dirname(env.source), path);
+  const normalized = posix.normalize(vaultPath);
+  if (!normalized.startsWith('attachments/')) return undefined;
+  const file = normalized.slice('attachments/'.length);
+  validate(env.images.has(file), env.source, '找不到图片 ' + file);
+  return '/attachments/' + file.split('/').map(encodeURIComponent).join('/');
+}
+
+const renderImage = markdown.renderer.rules.image;
+markdown.renderer.rules.image = (tokens, index, options, env, renderer) => {
+  const token = tokens[index];
+  const value = token.attrGet('src');
+  if (value && !/^(?:[a-z][a-z\d+.-]*:|\/)/i.test(value)) {
+    const url = attachmentUrl(value, env);
+    if (url) token.attrSet('src', url);
+  }
+  return renderImage(tokens, index, options, env, renderer);
+};
+
+markdown.inline.ruler.before('image', 'obsidian_image', (state, silent) => {
+  const match = /^!\[\[([^\]\r\n|]+)(?:\|([^\]\r\n]+))?\]\]/.exec(state.src.slice(state.pos, state.posMax));
+  if (!match || !imageExtension.test(match[1].trim())) return false;
+  const file = match[1].trim();
+  const path = file.startsWith('attachments/') ? file : 'attachments/' + file;
+  if (!silent) {
+    const url = attachmentUrl(path.split('/').map(encodeURIComponent).join('/'), state.env);
+    validate(url, state.env.source, '图片必须在 attachments 中');
+    const token = state.push('image', 'img', 0);
+    token.attrSet('src', url);
+    token.attrSet('alt', '');
+    const alt = new state.Token('text', '', 0);
+    alt.content = match[2]?.trim() || posix.basename(file);
+    token.children = [alt];
+  }
+  state.pos += match[0].length;
+  return true;
+});
+
+async function loadContent(categories, config, images) {  validate(Array.isArray(categories), config, '需要分类列表');
   const ids = new Set();
   const routes = new Map();
   for (const category of categories) {
@@ -70,26 +125,36 @@ async function loadContent() {
     for (const file of files) {
       const source = folder + '/' + file;
       const { data, body } = await yaml(source, true);
+      const env = { source: source.slice('content/'.length), images };
       validate(data && typeof data === 'object' && !Array.isArray(data), source, '属性必须是键值对');
-      for (const field of Object.keys(data)) validate(fields.includes(field), source, '未知属性 ' + field);
+      for (const [field, value] of Object.entries(data)) {
+        validate(fields.includes(field), source, '未知属性 ' + field);
+        if (value == null || typeof value === 'string' && !value.trim()) delete data[field];
+      }
       for (const field of fields.filter(field => field !== 'tags')) {
         if (field in data) validate(typeof data[field] === 'string', source, field + ' 必须是文本');
       }
-      validate(data.name?.trim(), source, '缺少 name');
-      validate(webUrl(data.url), source, 'url 必须是 HTTP 或 HTTPS 地址');
+      validate(!('url' in data) || webUrl(data.url), source, 'url 必须是 HTTP 或 HTTPS 地址');
       validate(!('rss' in data) || webUrl(data.rss), source, 'rss 必须是 HTTP 或 HTTPS 地址');
-      validate(!('logo' in data) || webUrl(data.logo) || siteImage(data.logo), source, 'logo 必须是图片 URL 或站内路径');
+      if (data.logo && !webUrl(data.logo) && !siteImage(data.logo)) {
+        data.logo = attachmentUrl(data.logo, env);
+        validate(data.logo, source, 'logo 必须是图片 URL、站内路径或库内附件');
+      }
       validate(!('open' in data) || ['same-tab', 'new-tab'].includes(data.open), source, 'open 必须是 same-tab 或 new-tab');
       validate(!('tags' in data) || Array.isArray(data.tags) &&
         data.tags.every(tag => typeof tag === 'string' && tag.trim()), source, 'tags 必须是文本列表');
-      const raw = data.permalink ?? '/' + category.id + '/' + file.slice(0, -3);
+      if (!data.name || !data.url) {
+        console.log('跳过草稿：' + source + '（缺少 name 或 url）');
+        continue;
+      }
+      const raw = data.permalink ?? '/' + file.slice(0, -3);
       const parts = raw.replace(/\/$/, '').slice(1).split('/');
       validate(raw.startsWith('/') && parts.every(part => segment.test(part)) &&
         !reserved.has(parts[0]), source, '详情页路径无效。请使用小写字母、数字和连字符');
       const route = '/' + parts.join('/') + '/';
       validate(!routes.has(route), source, '路径 ' + route + ' 与 ' + routes.get(route) + ' 冲突');
       routes.set(route, source);
-      category.links.push({ ...data, body, bodyHtml: body ? markdown.render(body) : '', tags: [...new Set((data.tags ?? []).map(tag => tag.trim()))], route });
+      category.links.push({ ...data, body, bodyHtml: body ? markdown.render(body, env) : '', tags: [...new Set((data.tags ?? []).map(tag => tag.trim()))], route });
     }
   }
   return categories;
@@ -113,7 +178,8 @@ async function build() {
   validate(site.description === undefined || typeof site.description === 'string',
     config, 'description 必须是文本');
   const homeTitle = site.homeTitle || '链接导航';
-  const categories = await loadContent();
+  const images = new Set(await listImages());
+  const categories = await loadContent(site.categories, config, images);
   const dist = join(root, 'dist');
   const previous = join(root, '.dist-previous');
   const staging = join(root, '.dist-build');
@@ -128,6 +194,11 @@ async function build() {
   try {
     for (const asset of await readdir(join(root, 'public'))) {
       await cp(join(root, 'public', asset), join(staging, asset), { recursive: true, force: false, errorOnExist: true });
+    }
+    for (const image of images) {
+      const output = join(staging, 'attachments', image);
+      await mkdir(join(output, '..'), { recursive: true });
+      await cp(join(root, attachmentFolder, image), output, { force: false, errorOnExist: true });
     }
     const assets = join(staging, 'assets');
     await mkdir(assets, { recursive: true });
