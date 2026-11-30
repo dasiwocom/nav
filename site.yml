@@ -6,8 +6,34 @@ description: LINKSSG 导航站，按分类整理 AI 工具、笔记软件、在�
 
 # 列表顺序决定首页的分类顺序。
 categories:
+  - id: ai
+    name: 人工智能
+  - id: online-tools
+    name: 在线工具
+  - id: learning
+    name: 编程学习
+  - id: devops
+    name: 开发运维
+  - id: tech-comm
+    name: 技术社区
+  - id: software
+    name: 软件工具
+  - id: code-hosting
+    name: 代码托管
+  - id: languages
+    name: 编程语言
+  - id: editors
+    name: 代码编辑器
+  - id: webmaster
+    name: 建站站长
+  - id: research
+    name: 科研学术
+  - id: design
+    name: 设计创作
   - id: notes
     name: 笔记软件
+  - id: office
+    name: 办公协作
   - id: cloud
     name: 云计算
   - id: linux
@@ -20,30 +46,24 @@ categories:
     name: 邮箱
   - id: cloud-storage
     name: 网盘
-  - id: online-tools
-    name: 在线工具
   - id: capture
     name: 录屏截图
   - id: databases
     name: 数据库
-  - id: languages
-    name: 编程语言
-  - id: editors
-    name: 代码编辑器
-  - id: learning
-    name: 编程学习
   - id: wallpapers
     name: 壁纸
   - id: maps
     name: 地图
-  - id: ai
-    name: 人工智能
   - id: news
     name: 新闻资讯
   - id: music
     name: 音乐
   - id: fun
     name: 趣味网站
+  - id: reading
+    name: 阅读人文
+  - id: social
+    name: 社交社区
   - id: messaging
     name: 即时通讯
   - id: app-stores
@@ -64,7 +84,5 @@ categories:
     name: 图标
   - id: education
     name: 院校
-  - id: code-hosting
-    name: 代码托管
   - id: misc
     name: 未分类
