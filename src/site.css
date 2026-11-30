@@ -252,6 +252,9 @@ h1 { font-size: clamp(29px, 4vw, 36px); font-weight: 730; letter-spacing: -.035e
   :root { --gutter: 20px; }
   .top-inner { padding-inline: 20px; }
 }
+@media (max-width: 600px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+}
 @media (max-width: 480px) {
   :root { --header: 56px; }
   .grid { gap: 10px; }
