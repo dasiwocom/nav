@@ -1,22 +1,21 @@
 ---
+
 name: getstickerpack
 url: https://getstickerpack.com/
 open:
 tags: [设计素材, 设计资源]
 logo: attachments/logos/getstickerpack-com.webp
-description: getstickerpack是图标与设计素材库，支持图标检索与预览、SVG/矢量下载等功能，适合前端开发、界面设计。在getstickerpack官网可查看功能介绍、下载入口与使用说明。getstickerpack是常用的图标库。
+description: getstickerpack 是面向 WhatsApp 和 iMessage 的贴图制作与分享平台，用户可三步把照片或透明 PNG 做成专属贴纸包并发布，也能搜索下载海量创作者贴纸，适合想给聊天增添个性表达或推广原创贴纸的作者。
 rss:
 permalink:
+
 ---
 
-## getstickerpack是什么
+## 三步做出自己的贴纸
+getstickerpack 把贴纸制作流程简化为起名、添加贴纸、裁切导入几步。用户上传照片后可用手指抠出轮廓，或直接导入已做好的透明 PNG，单个贴纸包最多容纳 30 张贴纸，完成后即可一键添加到 WhatsApp 使用。
 
-getstickerpack属于图标与设计素材库，主要提供授权信息查询、风格与分类筛选等能力。很多用户用getstickerpack来界面设计，也可以通过它完成PPT 配图。作为常见的图标库，getstickerpack在易用性和功能覆盖上各有特点。
+## 海量贴纸包社区
+平台汇集了上万个由创作者和品牌发布的贴纸包，涵盖表情、动漫、影视和生活等主题，服务超过两亿用户。用户可搜索并直接订阅喜欢的贴纸包，在群聊中发送，让创作被发现、传播，形成贴纸分享的社交生态。
 
-## getstickerpack能做什么
-
-日常使用中，getstickerpack可以胜任授权信息查询和风格与分类筛选。需要SVG/矢量下载时，getstickerpack也提供了对应入口。无论是界面设计还是PPT 配图，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用getstickerpack
-
-打开getstickerpack官网（https://getstickerpack.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择矢量图标时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+## 面向创作者的分发
+对插画师和品牌而言，getstickerpack 既是制作工具也是分发渠道：注册和发布免费，作品可被全球用户搜索下载。想让自己的 IP 在即时通讯场景中被使用，这里提供了一条低门槛的上架路径。

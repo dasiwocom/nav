@@ -1,22 +1,20 @@
 ---
+
 name: tagspaces
 url: https://www.tagspaces.org/
 open:
 tags: [实用资源]
 logo: attachments/logos/tagspaces-org.webp
-description: tagspaces是实用工具与资源站点，支持社区交流、资料检索等功能，适合处理日常任务、获取实用资源。在tagspaces官网可查看功能介绍、下载入口与使用说明。tagspaces是常用的实用工具。
+description: TagSpaces 是本地优先的文件管理与标签工具，无需账号和云端，标签直接写在文件旁侧随文件移动，支持 Web Clipper 收藏网页、50 多种格式预览与离线 AI 处理，适合注重隐私、希望彻底掌控资料的用户。
 rss:
 permalink:
+
 ---
 
-## tagspaces是什么
+## 标签跟着文件走
 
-tagspaces属于实用工具与资源站点，主要提供在线工具与查询、软件与素材获取等能力。很多用户用tagspaces来处理日常任务，也可以通过它完成查找资料。作为常见的实用工具，tagspaces在易用性和功能覆盖上各有特点。
+TagSpaces 把标签、描述和颜色以普通文件形式存在文档旁边，不依赖中心数据库，因此换设备或换软件都不会丢失元数据。它支持给任意文件和文件夹打标、加缩略图，用 Markdown 写笔记，浏览时可直接预览图片、PDF、音视频等 50 多种格式。
 
-## tagspaces能做什么
+## 离线 AI 与扩展玩法
 
-日常使用中，tagspaces可以胜任在线工具与查询和软件与素材获取。需要资料检索时，tagspaces也提供了对应入口。无论是处理日常任务还是查找资料，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用tagspaces
-
-打开tagspaces官网（https://www.tagspaces.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+借助 Ollama 等本地模型，它可以离线为文件自动生成标签、摘要，甚至批量处理图片并提取主色。Web Clipper 能把网页、截图存成本地文件，Pro 版还提供看板视图、地图视图和 S3 对象存储接入。适合做资料整理、个人知识库或家族照片管理。

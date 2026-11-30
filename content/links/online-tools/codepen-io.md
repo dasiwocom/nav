@@ -1,22 +1,20 @@
 ---
+
 name: CodePen
 url: https://codepen.io/
 open:
 tags: [前端开发, 浏览器工具]
 logo: attachments/logos/codepen-io.webp
-description: CodePen是在线工具，支持文件与图片处理、浏览器内直接处理任务等功能，适合快速完成小任务、格式转换。在CodePen官网可查看功能介绍、下载入口与使用说明。CodePen是常用的在线工具。
+description: CodePen 是前端开发者在线写代码、即时预览并分享作品的作品集社区，HTML、CSS、JavaScript 三段编辑区随手可得，Pen 可 Fork 改造、嵌入博客，还能参加每周挑战，适合练手、找灵感和展示动效。
 rss:
 permalink:
+
 ---
 
-## CodePen是什么
+## 三段式编辑器与即时预览
 
-CodePen属于在线工具，主要提供无需安装软件、文本与代码工具等能力。很多用户用CodePen来图片处理，也可以通过它完成格式转换。作为常见的在线工具，CodePen在易用性和功能覆盖上各有特点。
+CodePen 把 HTML、CSS、JavaScript 分成三个编辑区，输入即预览，省掉本地起服务的麻烦；作品称为 Pen，可以设为公开或私有，前端素材托管后直接嵌入博客和文档，适合快速验证一段动效或布局想法。
 
-## CodePen能做什么
+## Fork、合集与每周挑战构成的社区
 
-日常使用中，CodePen可以胜任无需安装软件和文本与代码工具。需要文件与图片处理时，CodePen也提供了对应入口。无论是图片处理还是格式转换，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用CodePen
-
-打开CodePen官网（https://codepen.io/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+看到别人的 Pen 可以 Fork 一份改成自己的版本，用 Collection 把同主题作品归档；站内还有每周挑战活动和排行榜，开发者借此练手、互相点评，也把 CodePen 当成可视化的前端作品集。

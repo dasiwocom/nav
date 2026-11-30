@@ -1,22 +1,24 @@
 ---
+
 name: Rocky Linux
 url: https://rockylinux.org/
 open:
 tags: [Linux, 系统软件]
 logo: attachments/logos/rockylinux-org.webp
-description: Rocky Linux是Linux 发行版与操作系统，支持系统镜像下载、社区文档支持等功能，适合搭建服务器、学习与实验。在Rocky Linux官网可查看功能介绍、下载入口与使用说明。Rocky Linux是常用的Linux。
+description: Rocky Linux 是 CentOS 创始人 Gregory Kurtzer 发起的社区发行版，以 1:1 兼容 RHEL 为目标，承诺永久免费、长期维护，被视为 CentOS 精神续作。官网提供镜像与迁移工具，适合需要稳定企业系统的运维。
 rss:
 permalink:
+
 ---
 
-## Rocky Linux是什么
+## 承接 CentOS 的衣钵
 
-Rocky Linux属于Linux 发行版与操作系统，主要提供安装与升级、社区文档支持等能力。很多用户用Rocky Linux来搭建服务器，也可以通过它完成学习与实验。作为常见的Linux，Rocky Linux在易用性和功能覆盖上各有特点。
+CentOS 项目转向 Stream 后，原创始人 Gregory Kurtzer 发起 Rocky Linux，目标是做与 RHEL 1:1 二进制兼容的免费企业系统。社区很快推出可用版本，并提供 migrate2rocky 脚本帮助用户从 CentOS 等系统原地迁移。
 
-## Rocky Linux能做什么
+## 社区治理与支持周期
 
-日常使用中，Rocky Linux可以胜任安装与升级和社区文档支持。需要系统镜像下载时，Rocky Linux也提供了对应入口。无论是搭建服务器还是学习与实验，都可以先在官网了解功能再决定是否深入使用。
+Rocky Linux 由 Rocky Enterprise Software Foundation 管理，强调社区驱动与稳定可预测的版本节奏。官网公布各版本生命周期与安全公告，提供 ISO、云镜像、容器镜像及多地镜像源，便于生产环境部署与更新。
 
-## 如何使用Rocky Linux
+## 与 AlmaLinux 的差异
 
-打开Rocky Linux官网（https://rockylinux.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Rocky 与 AlmaLinux 同为 CentOS 替代，定位接近但有区别：Rocky 更强调 1:1 兼容与创始人的正统叙事，AlmaLinux 则由 CloudLinux 发起并获大额赞助、基金会治理更规范。用户可按对治理模式、迁移工具与长期维护的偏好选择。

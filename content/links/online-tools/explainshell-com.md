@@ -1,22 +1,20 @@
 ---
+
 name: explainshell
 url: https://explainshell.com/
 open:
 tags: [浏览器工具]
 logo: attachments/logos/explainshell-com.webp
-description: explainshell是在线工具，支持文件与图片处理、无需安装软件等功能，适合图片处理、格式转换。在explainshell官网可查看功能介绍、下载入口与使用说明。explainshell是常用的在线工具。
+description: explainshell 把一条 shell 命令拆成片段，逐段标注参数含义并附上对应的 man 手册原文，遇到看不懂的复杂命令时贴进去就能明白每个选项在做什么，适合 Linux 用户和刚接触命令行的人。
 rss:
 permalink:
+
 ---
 
-## explainshell是什么
+## 把长命令拆开逐段对照 man 手册
 
-explainshell属于在线工具，主要提供浏览器内直接处理任务、文件与图片处理等能力。很多用户用explainshell来格式转换，也可以通过它完成快速完成小任务。作为常见的在线工具，explainshell在易用性和功能覆盖上各有特点。
+explainshell 的做法是把一条 shell 命令按参数拆开，每一段旁边直接给出对应的手册说明，复杂的管道、重定向和选项组合一下就能读懂；不用再翻厚厚的 man 页，适合 Linux 用户和命令行新手。
 
-## explainshell能做什么
+## 从理解到写出自己的命令
 
-日常使用中，explainshell可以胜任浏览器内直接处理任务和文件与图片处理。需要文本与代码工具时，explainshell也提供了对应入口。无论是格式转换还是快速完成小任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用explainshell
-
-打开explainshell官网（https://explainshell.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+它支持 bash 等常见 shell，社区还维护了大量命令的解析数据；看懂别人的脚本后可以照着改出自己的写法，是排查运维命令、学习 shell 语法时很顺手的查阅站。

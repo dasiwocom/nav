@@ -1,22 +1,20 @@
 ---
+
 name: Diffchecker
 url: https://www.diffchecker.com/
 open:
 tags: [文本处理, 浏览器工具]
 logo: attachments/logos/diffchecker-com.webp
-description: Diffchecker是在线工具，支持文本与代码工具、文件与图片处理等功能，适合快速完成小任务、图片处理。在Diffchecker官网可查看功能介绍、下载入口与使用说明。Diffchecker是常用的在线工具。
+description: Diffchecker 是在线比对两段文本或文件差异的工具，把新增、删除和修改逐行高亮出来，也能做图片差异对比，另有桌面客户端与账号同步历史记录，适合程序员看代码改动、编辑校对文稿版本。
 rss:
 permalink:
+
 ---
 
-## Diffchecker是什么
+## 逐行高亮让改动一目了然
 
-Diffchecker属于在线工具，主要提供浏览器内直接处理任务、文本与代码工具等能力。很多用户用Diffchecker来格式转换，也可以通过它完成快速完成小任务。作为常见的在线工具，Diffchecker在易用性和功能覆盖上各有特点。
+Diffchecker 把两段文本并排放置，新增、删除和修改的内容分别高亮，长文档里找差异比肉眼扫快得多；粘贴文本或上传文件都能比对，还支持暗色界面，适合程序员核对代码改动、编辑校对稿件。
 
-## Diffchecker能做什么
+## 不止文本：文件、图片与桌面版
 
-日常使用中，Diffchecker可以胜任浏览器内直接处理任务和文本与代码工具。需要文件与图片处理时，Diffchecker也提供了对应入口。无论是格式转换还是快速完成小任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Diffchecker
-
-打开Diffchecker官网（https://www.diffchecker.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+除文字比对，它还提供图片差异对比，两张图叠加后会标出不同区域；桌面客户端可离线使用，注册账号后比对记录会保存在云端方便随时回看，适合需要反复对照合同和文档的用户。

@@ -1,22 +1,24 @@
 ---
+
 name: JetBrains
 url: https://www.jetbrains.com/
 open:
 tags: [代码编辑]
 logo: attachments/logos/jetbrains-com.webp
-description: JetBrains是代码编辑器，支持语法高亮与智能补全、扩展插件生态等功能，适合多语言项目、开发调试。在JetBrains官网可查看功能介绍、下载入口与使用说明。JetBrains是常用的代码编辑器。
+description: JetBrains 是以智能 IDE 著称的捷克软件公司，旗下有 IntelliJ IDEA、PyCharm、WebStorm、GoLand 等针对语言的集成开发环境，以强大的代码补全、重构、调试和版本控制集成闻名，适合追求深度代码智能的专业开发者与企业。
 rss:
 permalink:
+
 ---
 
-## JetBrains是什么
+## 一整套语言专用 IDE
 
-JetBrains属于代码编辑器，主要提供内置终端与调试、版本控制集成等能力。很多用户用JetBrains来多语言项目，也可以通过它完成编写代码。作为常见的代码编辑器，JetBrains在易用性和功能覆盖上各有特点。
+JetBrains 不做「一个编辑器配插件」，而是为不同技术栈打造专门 IDE：Java 用 IntelliJ IDEA，Python 用 PyCharm，前端用 WebStorm，Go、Rust、PHP、数据库也各有对应产品。它们共享 IntelliJ 平台，操作体验一致、切换成本低，还能通过统一账号同步设置与授权，对同时维护多语言项目的团队尤其友好。
 
-## JetBrains能做什么
+## 智能补全与重构
 
-日常使用中，JetBrains可以胜任内置终端与调试和版本控制集成。需要语法高亮与智能补全时，JetBrains也提供了对应入口。无论是多语言项目还是编写代码，都可以先在官网了解功能再决定是否深入使用。
+这类 IDE 的强项是对代码语义的深度理解：补全、跳转、查找引用和重命名重构都很精准，能在大规模代码库里安全地批量修改。内置调试器、测试运行器、数据库工具和 Git 界面，让日常开发展开一个窗口就能完成大部分工作。
 
-## 如何使用JetBrains
+## 授权方式与适用人群
 
-打开JetBrains官网（https://www.jetbrains.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择IDE时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+JetBrains 产品多为商业授权，个人和小团队可申请免费或优惠许可，学生与开源开发者也能免费使用。相比轻量编辑器，它更重、更吃内存，但换来的生产力提升明显，适合大型项目、企业开发和需要频繁重构的团队。

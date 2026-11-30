@@ -1,22 +1,20 @@
 ---
+
 name: Flathub
 url: https://flathub.org/
 open:
 tags: [应用下载]
 logo: attachments/logos/flathub-org.svg
-description: Flathub是应用商店，支持按分类浏览推荐、版本更新管理等功能，适合更新已装应用、发现新工具。在Flathub官网可查看功能介绍、下载入口与使用说明。Flathub是常用的应用商店。
+description: Flathub 是 Linux 桌面最活跃的 Flatpak 应用仓库，汇集 GIMP、VS Code 等应用。应用以沙盒运行、权限可控，依赖由统一运行时提供，一次安装即可在 Fedora、Ubuntu、Arch 上使用。
 rss:
 permalink:
+
 ---
 
-## Flathub是什么
+## Linux 桌面的统一应用仓库
 
-Flathub属于应用商店，主要提供查找与下载应用、按分类浏览推荐等能力。很多用户用Flathub来安装常用软件，也可以通过它完成发现新工具。作为常见的应用商店，Flathub在易用性和功能覆盖上各有特点。
+Flathub 是 Flatpak 生态中最活跃的远程仓库，收录 GIMP、Blender、Spotify、VS Code 等桌面应用。应用以沙盒运行，权限按需授予，运行时依赖由 Flatpak 统一提供，因此 Fedora、Ubuntu、Arch 用户拿到的往往是同一个版本，不必等发行版自行打包。
 
-## Flathub能做什么
+## 安装与权限管理要点
 
-日常使用中，Flathub可以胜任查找与下载应用和按分类浏览推荐。需要版本更新管理时，Flathub也提供了对应入口。无论是安装常用软件还是发现新工具，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Flathub
-
-打开Flathub官网（https://flathub.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择应用下载时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+装好 flatpak 并添加 Flathub 源后，用 flatpak search 查找、flatpak install 安装。首次运行应用会弹出权限请求，按需求放行摄像头、麦克风或文件系统访问。更新用 flatpak update 一条命令完成，需要时用 flatpak list 查版本再回退。

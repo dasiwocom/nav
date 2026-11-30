@@ -1,22 +1,24 @@
 ---
+
 name: Outlook
 url: https://outlook.live.com/
 open:
 tags: [电子邮件]
 logo: attachments/logos/outlook-live-com.webp
-description: Outlook是电子邮箱服务，支持通讯录与文件夹管理、垃圾邮件过滤等功能，适合注册账号、日常沟通。在Outlook官网可查看功能介绍、下载入口与使用说明。Outlook是常用的邮箱。
+description: Outlook 是微软推出的邮件与个人信息管理服务，网页版与 Office、OneDrive、日历深度集成，支持聚焦收件箱、邮件规则管理和广告邮件过滤，适合使用 Microsoft 账号、习惯 Office 办公套件的人群。
 rss:
 permalink:
+
 ---
 
-## Outlook是什么
+## 聚焦收件箱与邮件整理
 
-Outlook属于电子邮箱服务，主要提供多端同步、邮件收发等能力。很多用户用Outlook来日常沟通，也可以通过它完成工作邮件。作为常见的邮箱，Outlook在易用性和功能覆盖上各有特点。
+Outlook 的“聚焦收件箱”把重要邮件与其他邮件分开，系统按联络频率自动筛选，减少通知干扰；配合规则（rules）、快速操作和 Sweep 批量清理，可自动把特定发件人的邮件归档或删除，适合订阅多、邮件杂的用户。
 
-## Outlook能做什么
+## 与 Office 和 OneDrive 的联动
 
-日常使用中，Outlook可以胜任多端同步和邮件收发。需要通讯录与文件夹管理时，Outlook也提供了对应入口。无论是日常沟通还是工作邮件，都可以先在官网了解功能再决定是否深入使用。
+作为微软生态的一部分，Outlook.com 与 Word、Excel、OneDrive 无缝衔接：邮件附件可直接云端预览与协作编辑，在线文档随邮件发送。使用 Microsoft 账号登录后，跨 Windows、iOS、Android 体验一致，适合 Office 重度用户。
 
-## 如何使用Outlook
+## 日历、联系人一体化
 
-打开Outlook官网（https://outlook.live.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择电子邮箱时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Outlook 不只是邮箱，还整合了日历、联系人和待办 To Do。可在邮件里直接把日程转成日历事件、共享日历给家人同事，也能在邮件中发起投票和安排会议时间，兼具个人邮件管理与轻量级日程规划功能。

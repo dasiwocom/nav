@@ -1,22 +1,20 @@
 ---
+
 name: clashvergerev
 url: https://clashvergerev.com/
 open:
 tags: [网络安全, 实用资源]
 logo: attachments/logos/clashvergerev-com.webp
-description: clashvergerev是实用工具与资源站点，支持资料检索、社区交流等功能，适合查找资料、处理日常任务。在clashvergerev官网可查看功能介绍、下载入口与使用说明。clashvergerev是常用的实用工具。
+description: clashvergerev 是 Clash Verge Rev 的中文文档站，介绍这款基于 Tauri、内置 Mihomo 内核的跨平台代理客户端，提供下载、安装、订阅导入、规则合并与排错教程。它面向 Windows、macOS、Linux 用户，适合需要配置代理与远程办公环境的用户查阅。
 rss:
 permalink:
+
 ---
 
-## clashvergerev是什么
+## 从下载到上手
 
-clashvergerev属于实用工具与资源站点，主要提供资料检索、软件与素材获取等能力。很多用户用clashvergerev来查找资料，也可以通过它完成处理日常任务。作为常见的实用工具，clashvergerev在易用性和功能覆盖上各有特点。
+站点把新手指引拆成三步：先到下载页按系统选包（Windows 一般选 x64-setup.exe，苹果芯片选 aarch64.dmg），再按安装教程完成安装，最后在订阅页导入订阅链接并开启系统代理。macOS 首次打开需在终端执行一条授权命令，这些坑在常见问题里都有对应解法，照着做基本能一次成功。
 
-## clashvergerev能做什么
+## 配置增强与排错
 
-日常使用中，clashvergerev可以胜任资料检索和软件与素材获取。需要社区交流时，clashvergerev也提供了对应入口。无论是查找资料还是处理日常任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用clashvergerev
-
-打开clashvergerev官网（https://clashvergerev.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Clash Verge Rev 只内置 Clash.Meta（Mihomo）内核，TUN、规则与脚本能力开箱即用。进阶用法是通过 Merge（YAML）和 Script（JavaScript）对订阅做无侵入增强，右键即可编辑合并；系统代理守卫会在异常退出时自动恢复网络，避免断网。升级后配置消失、TUN 授权失败等问题，文档也给出了具体处理步骤。

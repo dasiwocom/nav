@@ -1,22 +1,20 @@
 ---
+
 name: Everything
 url: https://www.voidtools.com/
 open:
 tags: [系统工具, 实用资源]
 logo: attachments/logos/voidtools-com.webp
-description: Everything是实用工具与资源站点，支持软件与素材获取、在线工具与查询等功能，适合获取实用资源、处理日常任务。在Everything官网可查看功能介绍、下载入口与使用说明。Everything是常用的实用工具。
+description: Everything 是 Windows 平台上极速的本地文件搜索工具，通过读取 NTFS 主文件表建立索引，按键即刻出结果，支持按名称、路径、正则、大小与时间筛选，并提供网络访问能力，适合文件繁多、苦于系统搜索慢的用户。
 rss:
 permalink:
+
 ---
 
-## Everything是什么
+## 秒级定位文件
 
-Everything属于实用工具与资源站点，主要提供资料检索、在线工具与查询等能力。很多用户用Everything来查找资料，也可以通过它完成处理日常任务。作为常见的实用工具，Everything在易用性和功能覆盖上各有特点。
+Everything 不遍历文件本身，而是读取 NTFS 卷的 MFT 元数据，因此索引快、占用资源少，输入几个字符就能即时看到匹配结果。它支持通配符、正则表达式以及按大小、修改日期、扩展名过滤，配合多关键词组合能迅速缩小范围。
 
-## Everything能做什么
+## 索引范围与远程访问
 
-日常使用中，Everything可以胜任资料检索和在线工具与查询。需要软件与素材获取时，Everything也提供了对应入口。无论是查找资料还是处理日常任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Everything
-
-打开Everything官网（https://www.voidtools.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+默认只索引本地 NTFS 分区，可在选项里纳入 FAT、网络盘或可移动存储；结果列表还能批量重命名、复制路径。开启 HTTP 服务器后，局域网内其他设备可通过浏览器搜索共享索引。免费且体积轻巧，是 Windows 用户替代系统搜索的首选。

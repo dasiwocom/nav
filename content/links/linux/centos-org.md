@@ -1,22 +1,24 @@
 ---
+
 name: CentOS
 url: https://www.centos.org/
 open:
 tags: [Linux, 系统软件]
 logo: attachments/logos/centos-org.svg
-description: CentOS是Linux 发行版与操作系统，支持软件包管理、系统镜像下载等功能，适合搭建服务器、日常桌面使用。在CentOS官网可查看功能介绍、下载入口与使用说明。CentOS是常用的Linux。
+description: CentOS 曾是 RHEL 源码重建的社区发行版，以免费、稳定、长期支持的企业级特性闻名；后转向 CentOS Stream，成为 RHEL 上游的滚动预览版。官网提供镜像与迁移指引，适合评估 RHEL 生态或规划替代方案的用户。
 rss:
 permalink:
+
 ---
 
-## CentOS是什么
+## 从稳定克隆到上游预览
 
-CentOS属于Linux 发行版与操作系统，主要提供软件包管理、社区文档支持等能力。很多用户用CentOS来搭建服务器，也可以通过它完成学习与实验。作为常见的Linux，CentOS在易用性和功能覆盖上各有特点。
+CentOS Linux 长期以免费版 RHEL 著称，跟随 RHEL 大版本并提供十年支持。2020 年项目宣布重心转向 CentOS Stream：它不再落后于 RHEL，而是作为其上游开发分支，先于 RHEL 整合新特性，定位从稳定复刻变成滚动预览。
 
-## CentOS能做什么
+## CentOS Stream 怎么用
 
-日常使用中，CentOS可以胜任软件包管理和社区文档支持。需要安装与升级时，CentOS也提供了对应入口。无论是搭建服务器还是学习与实验，都可以先在官网了解功能再决定是否深入使用。
+Stream 每隔一段时间滚动更新，适合希望提前体验即将进入 RHEL 的功能、参与 RHEL 生态开发的团队。官网提供 ISO、容器与云镜像下载，并说明它与 RHEL、Fedora 的关系。若生产环境需要严格稳定与长期支持，就要考虑迁移到 AlmaLinux、Rocky Linux 等替代。
 
-## 如何使用CentOS
+## 迁移路径与现状
 
-打开CentOS官网（https://www.centos.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+官网设有迁移相关文档，帮助用户把现有 CentOS 系统切换到 Stream 或其他 RHEL 兼容发行版。对运维而言，理解 CentOS Linux 已停服、Stream 定位变化是制定服务器升级计划的前提，也是评估 RHEL 订阅成本与国产化替代的起点。

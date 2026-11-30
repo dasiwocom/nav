@@ -1,22 +1,20 @@
 ---
+
 name: ScreenshotOne
 url: https://screenshotone.com/
 open:
 tags: [浏览器工具]
 logo: attachments/logos/screenshotone-com.webp
-description: ScreenshotOne是在线工具，支持文本与代码工具、浏览器内直接处理任务等功能，适合图片处理、格式转换。在ScreenshotOne官网可查看功能介绍、下载入口与使用说明。ScreenshotOne是常用的在线工具。
+description: ScreenshotOne 是面向开发者的网页截图 API，发一个 HTTP 请求就能用真实 Chrome 渲染并返回 PNG、WebP 或 PDF，内置规则拦截弹窗、广告和 Cookie 横幅，免去自建浏览器集群，每月免费一百张。
 rss:
 permalink:
+
 ---
 
-## ScreenshotOne是什么
+## 一个请求搞定干净的全页截图
 
-ScreenshotOne属于在线工具，主要提供无需安装软件、文本与代码工具等能力。很多用户用ScreenshotOne来图片处理，也可以通过它完成快速完成小任务。作为常见的在线工具，ScreenshotOne在易用性和功能覆盖上各有特点。
+ScreenshotOne 是给开发者用的截图 API，发一个 HTTP 请求，它就用真实 Chrome 渲染网页并返回 PNG、JPEG、WebP 或 PDF；内置五万多条规则拦截 Cookie 横幅、广告和聊天窗口，全页截图会自动滚动触发懒加载。
 
-## ScreenshotOne能做什么
+## 为什么不用自己跑 Puppeteer
 
-日常使用中，ScreenshotOne可以胜任无需安装软件和文本与代码工具。需要浏览器内直接处理任务时，ScreenshotOne也提供了对应入口。无论是图片处理还是快速完成小任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用ScreenshotOne
-
-打开ScreenshotOne官网（https://screenshotone.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+自己搭浏览器集群要处理扩容、升级和安全加固，而它把这事做成按量付费的服务：每月免费一百张，付费版十七美元起，只对成功截图计费，还提供多语言 SDK 和 webhook，适合规模化生成预览图。

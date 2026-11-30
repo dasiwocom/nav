@@ -1,22 +1,24 @@
 ---
+
 name: Cloudflare
 url: https://www.cloudflare.com/
 open:
 tags: [网站管理]
 logo: attachments/logos/cloudflare-com.webp
-description: Cloudflare是域名注册与 DNS 服务，支持网站接入配置、域名查询与注册等功能，适合配置解析记录、注册网站域名。在Cloudflare官网可查看功能介绍、下载入口与使用说明。Cloudflare是常用的域名注册。
+description: Cloudflare 是全球知名的边缘网络与安全平台，通过覆盖上百个国家的数据中心提供 CDN 加速、智能 DNS、DDoS 防护和 Web 应用防火墙，并延伸至 Workers 边缘计算与 R2 对象存储，适合为网站提速、抗攻击和出海部署的团队。
 rss:
 permalink:
+
 ---
 
-## Cloudflare是什么
+## 边缘网络带来的加速与防护
 
-Cloudflare属于域名注册与 DNS 服务，主要提供域名查询与注册、域名续费与转移等能力。很多用户用Cloudflare来配置解析记录，也可以通过它完成管理域名资产。作为常见的域名注册，Cloudflare在易用性和功能覆盖上各有特点。
+Cloudflare 把内容缓存到遍布全球的边缘节点，访客就近获取资源，显著降低延迟和源站带宽压力。流量会先经过它的网络，从而隐藏真实源 IP，并抵御大规模 DDoS 攻击；免费套餐即可启用基础 CDN 和 HTTPS。
 
-## Cloudflare能做什么
+## DNS、WAF 与开发者产品
 
-日常使用中，Cloudflare可以胜任域名查询与注册和域名续费与转移。需要DNS 解析管理时，Cloudflare也提供了对应入口。无论是配置解析记录还是管理域名资产，都可以先在官网了解功能再决定是否深入使用。
+除 CDN 外，Cloudflare 提供权威 DNS 解析、Web 应用防火墙、Bot 管理和零信任访问服务。面向开发者，Workers 可在边缘运行 JavaScript，实现轻量 API 与请求改写；R2 对象存储免出站流量费，Pages 可托管前端站点，组合起来能替代不少传统云架构。
 
-## 如何使用Cloudflare
+## 适合谁使用
 
-打开Cloudflare官网（https://www.cloudflare.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择DNS 解析时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+个人站长常用它做静态加速和免费 SSL，中大型企业则依赖其安全与合规能力保护业务。对出海业务而言，Cloudflare 的全球节点和 Anycast 网络能让海外用户获得更稳定的访问体验，域名接入也只需修改 nameserver。

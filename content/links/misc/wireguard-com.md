@@ -1,22 +1,20 @@
 ---
+
 name: WireGuard
 url: https://www.wireguard.com/
 open:
 tags: [网络安全, 实用资源]
 logo: attachments/logos/wireguard-com.webp
-description: WireGuard是实用工具与资源站点，支持在线工具与查询、社区交流等功能，适合处理日常任务、查找资料。在WireGuard官网可查看功能介绍、下载入口与使用说明。WireGuard是常用的实用工具。
+description: WireGuard 是一款现代开源 VPN 协议，采用 ChaCha20、Curve25519 等新式加密算法，代码量远小于传统方案，已合入 Linux 内核，以连接快、切换网络不断线和配置简洁著称，适合注重性能与可审计性的运维和隐私用户。
 rss:
 permalink:
+
 ---
 
-## WireGuard是什么
+## 精简设计带来的性能
 
-WireGuard属于实用工具与资源站点，主要提供资料检索、软件与素材获取等能力。很多用户用WireGuard来查找资料，也可以通过它完成处理日常任务。作为常见的实用工具，WireGuard在易用性和功能覆盖上各有特点。
+WireGuard 用约几千行代码实现完整 VPN 功能，攻击面小、便于审计，密钥交换采用 Noise 框架与现代密码学套件。它工作在 UDP 之上，握手快、延迟低，从 Wi-Fi 切到蜂窝网络时能平滑重连，手机日常使用体验明显好于传统协议。
 
-## WireGuard能做什么
+## 配置与部署要点
 
-日常使用中，WireGuard可以胜任资料检索和软件与素材获取。需要在线工具与查询时，WireGuard也提供了对应入口。无论是查找资料还是处理日常任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用WireGuard
-
-打开WireGuard官网（https://www.wireguard.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+配置只需公私钥和 AllowedIPs 等少量字段，跨平台客户端覆盖 Windows、macOS、Linux、iOS 和 Android。它本身不内置混淆和流量伪装，在受限网络里可能需要额外方案；部署时要妥善保管私钥并规划好路由，适合自建网关和远程组网场景。

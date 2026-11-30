@@ -1,22 +1,20 @@
 ---
+
 name: Firefox 火狐
 url: https://www.mozilla.org/firefox/
 open:
 tags: [网页浏览]
 logo: attachments/logos/mozilla-org.webp
-description: Firefox 火狐是网页浏览器，支持隐私与广告拦截、扩展插件支持等功能，适合日常上网、开发调试。在Firefox 火狐官网可查看功能介绍、下载入口与使用说明。Firefox 火狐是常用的浏览器。
+description: Firefox 火狐是 Mozilla 基金会开发的开源浏览器，以隐私保护和网页标准化见长。默认开启增强型跟踪保护，提供容器标签页隔离不同身份，扩展侧重隐私工具，账户同步基于 Firefox Sync，面向在意数据自主权的用户。
 rss:
 permalink:
+
 ---
 
-## Firefox 火狐是什么
+## 开源与跟踪保护
 
-Firefox 火狐属于网页浏览器，主要提供网页浏览与标签管理、跨设备书签同步等能力。很多用户用Firefox 火狐来开发调试，也可以通过它完成多设备同步。作为常见的浏览器，Firefox 火狐在易用性和功能覆盖上各有特点。
+Firefox 是 Mozilla 基金会维护的开源浏览器，代码公开可审计，不以广告画像为商业模式。增强型跟踪保护默认拦截已知第三方追踪器，并提供标准、严格两档强度。容器标签页把不同身份的 cookie 隔开，逛社交网站和登录工作后台时互不串味。
 
-## Firefox 火狐能做什么
+## 同步与扩展选择
 
-日常使用中，Firefox 火狐可以胜任网页浏览与标签管理和跨设备书签同步。需要扩展插件支持时，Firefox 火狐也提供了对应入口。无论是开发调试还是多设备同步，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Firefox 火狐
-
-打开Firefox 火狐官网（https://www.mozilla.org/firefox/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择网页浏览器时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Firefox Sync 用账户加密同步标签页、书签和密码，桌面与手机端体验一致。扩展生态虽不及 Chrome 庞大，但 uBlock Origin、Privacy Badger 等隐私插件体验扎实，about:config 里还能细调数百项参数。对在意数据自主权的用户，它是少数可选的主流浏览器。

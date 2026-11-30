@@ -1,22 +1,20 @@
 ---
+
 name: Screenshot Guru
 url: https://screenshot.guru/
 open:
 tags: [浏览器工具]
 logo: attachments/logos/screenshot-guru.svg
-description: Screenshot Guru是在线工具，支持文本与代码工具、浏览器内直接处理任务等功能，适合图片处理、快速完成小任务。在Screenshot Guru官网可查看功能介绍、下载入口与使用说明。Screenshot Guru是常用的在线工具。
+description: Screenshot Guru 是输入网址就能截取整张网页的在线工具，长页面也能一次截全，不用装软件或浏览器插件；不过需要登录的邮箱、Flash 内容和谷歌地图这类动态站点截不了，适合存文章、推文和网页证据。
 rss:
 permalink:
+
 ---
 
-## Screenshot Guru是什么
+## 输入网址即可截取整页长图
 
-Screenshot Guru属于在线工具，主要提供无需安装软件、文件与图片处理等能力。很多用户用Screenshot Guru来格式转换，也可以通过它完成图片处理。作为常见的在线工具，Screenshot Guru在易用性和功能覆盖上各有特点。
+Screenshot Guru 只要贴入网页完整地址、过一下验证码，就能把整页截成图片，长页面向下滚动的部分也会包含在内；不用装截图软件或浏览器插件，适合保存新闻报道、推文和需要留证的网页。
 
-## Screenshot Guru能做什么
+## 哪些页面它截不下来
 
-日常使用中，Screenshot Guru可以胜任无需安装软件和文件与图片处理。需要文本与代码工具时，Screenshot Guru也提供了对应入口。无论是格式转换还是图片处理，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Screenshot Guru
-
-打开Screenshot Guru官网（https://screenshot.guru/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+需要登录才能看的邮箱、内嵌 Flash 的播放器以及谷歌地图这类高度依赖脚本的页面，它无法抓取；工具本身不负责绕过登录态，遇到这类目标只能改用本地浏览器手动截图。

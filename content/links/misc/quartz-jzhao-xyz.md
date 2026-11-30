@@ -1,22 +1,20 @@
 ---
+
 name: quartz
 url: https://quartz.jzhao.xyz/
 open:
 tags: [静态建站, 实用资源]
 logo: attachments/logos/quartz-jzhao-xyz.webp
-description: quartz是实用工具与资源站点，支持软件与素材获取、资料检索等功能，适合处理日常任务、查找资料。在quartz官网可查看功能介绍、下载入口与使用说明。quartz是常用的实用工具。
+description: Quartz 是一款把 Markdown 变成网站的开源静态站点生成器，与 Obsidian 深度兼容，原生支持双向链接、嵌入、反向链接和关系图谱，自带全文搜索和 SPA 路由，适合想把笔记或数字花园发布上网的 Obsidian 用户。
 rss:
 permalink:
+
 ---
 
-## quartz是什么
+## 为笔记公开而生
 
-quartz属于实用工具与资源站点，主要提供社区交流、在线工具与查询等能力。很多用户用quartz来处理日常任务，也可以通过它完成获取实用资源。作为常见的实用工具，quartz在易用性和功能覆盖上各有特点。
+Quartz 直接读取 Obsidian 库中的 Markdown，双向链接、嵌入和反向链接都能保留，关系图谱也能在网页端重现，省去手动改链接的麻烦。它还内置全文搜索、代码高亮、LaTeX 公式与悬停预览，静态输出配合 SPA 路由让页面切换极快。
 
-## quartz能做什么
+## 部署与定制路径
 
-日常使用中，quartz可以胜任社区交流和在线工具与查询。需要软件与素材获取时，quartz也提供了对应入口。无论是处理日常任务还是获取实用资源，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用quartz
-
-打开quartz官网（https://quartz.jzhao.xyz/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+使用前需要 Node 22 与 npm 10，可用 GitHub 模板一键建仓，用 npx quartz create 初始化、npx quartz sync 推送。主题通过 JSX 组件和插件系统调整，可部署到 GitHub Pages 或 Cloudflare 等平台，适合爱动手的笔记博主。

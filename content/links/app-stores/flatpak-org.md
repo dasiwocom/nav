@@ -1,22 +1,20 @@
 ---
+
 name: Flatpak
 url: https://flatpak.org/
 open:
 tags: [应用下载]
 logo: attachments/logos/flatpak-org.webp
-description: Flatpak是应用商店，支持查找与下载应用、按分类浏览推荐等功能，适合发现新工具、安装常用软件。在Flatpak官网可查看功能介绍、下载入口与使用说明。Flatpak是常用的应用商店。
+description: Flatpak 是一套 Linux 桌面应用沙盒与分发框架，让应用自带运行时依赖、与系统发行版解耦。权限按应用精细授予，同一软件可在不同发行版上以相同版本运行，降低跨发行版打包与维护成本，面向 Linux 桌面用户和应用开发者。
 rss:
 permalink:
+
 ---
 
-## Flatpak是什么
+## 沙盒与运行时如何工作
 
-Flatpak属于应用商店，主要提供版本更新管理、查看权限与系统要求等能力。很多用户用Flatpak来发现新工具，也可以通过它完成更新已装应用。作为常见的应用商店，Flatpak在易用性和功能覆盖上各有特点。
+Flatpak 把应用连同所需库一起打包，依靠统一的运行时避免与系统依赖冲突。每个应用运行在沙盒中，只能访问被明确授权的文件、设备和网络接口。这种设计让同一软件包能在多种 Linux 发行版上跑出一致效果，也降低了开发者为不同发行版重复打包的负担。
 
-## Flatpak能做什么
+## 常用命令与远程仓库
 
-日常使用中，Flatpak可以胜任版本更新管理和查看权限与系统要求。需要按分类浏览推荐时，Flatpak也提供了对应入口。无论是发现新工具还是更新已装应用，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Flatpak
-
-打开Flatpak官网（https://flatpak.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择应用下载时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+常用命令：flatpak remote-add 添加仓库，flatpak search 搜索，flatpak install 与 remove 安装卸载，flatpak update 统一升级。权限可用 flatpak override 细调。它面向桌面 Linux，另有 Snap 可选。

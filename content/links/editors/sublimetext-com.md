@@ -1,22 +1,24 @@
 ---
+
 name: Sublime Text
 url: https://www.sublimetext.com/
 open:
 tags: [代码编辑]
 logo: attachments/logos/sublimetext-com.webp
-description: Sublime Text是代码编辑器，支持内置终端与调试、版本控制集成等功能，适合开发调试、编写代码。在Sublime Text官网可查看功能介绍、下载入口与使用说明。Sublime Text是常用的代码编辑器。
+description: Sublime Text 是以速度和手感著称的跨平台代码编辑器，凭借 Goto Anything 快速跳转、多光标编辑、命令面板与分屏功能享有口碑，支持众多语言和插件且可长期试用，适合追求流畅编辑体验的开发者与文本处理用户。
 rss:
 permalink:
+
 ---
 
-## Sublime Text是什么
+## 快到跟得上思路
 
-Sublime Text属于代码编辑器，主要提供版本控制集成、内置终端与调试等能力。很多用户用Sublime Text来编写代码，也可以通过它完成多语言项目。作为常见的代码编辑器，Sublime Text在易用性和功能覆盖上各有特点。
+Sublime Text 以启动和响应速度见长，打开大文件、执行查找替换都十分顺滑。Goto Anything（Ctrl+P）能用模糊匹配秒开文件或跳到指定符号；多光标编辑可同时修改多行，配合命令面板几乎不用离开键盘就能完成操作。
 
-## Sublime Text能做什么
+## 分屏、片段与插件
 
-日常使用中，Sublime Text可以胜任版本控制集成和内置终端与调试。需要扩展插件生态时，Sublime Text也提供了对应入口。无论是编写代码还是多语言项目，都可以先在官网了解功能再决定是否深入使用。
+它支持水平、垂直分屏，方便对照或同时编辑多段代码；Snippets 可保存常用代码片段一键展开。通过 Package Control 安装插件后，能扩展语法、主题、LSP 支持和构建系统，把轻量编辑器武装成适合多种语言的工具。
 
-## 如何使用Sublime Text
+## 授权与适用人群
 
-打开Sublime Text官网（https://www.sublimetext.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择IDE时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Sublime Text 可长期免费试用，仅偶尔弹出购买提示，授权一次性买断、跨设备使用。它适合重视编辑手感、经常处理文本与代码的用户，从前端到后端都有人把它当作主力或备用编辑器；需要团队协作与内置调试时，通常会搭配 IDE 使用。

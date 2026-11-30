@@ -1,22 +1,20 @@
 ---
+
 name: adriansblinkecollection
 url: https://adriansblinkiecollection.neocities.org/
 open:
 tags: [设计素材, 实用资源]
 logo: attachments/logos/adriansblinkiecollection-neocities-org.svg
-description: adriansblinkecollection是实用工具与资源站点，支持资料检索、在线工具与查询等功能，适合查找资料、处理日常任务。在adriansblinkecollection官网可查看功能介绍、下载入口与使用说明。adriansblinkecollection是常用的实用工具。
+description: adriansblinkiecollection 是搭建在 Neocities 上的复古 blinkie 收藏站，专门汇集九十年代个人主页风格的闪烁小动画图标，并按类别分类展示。它延续了早期互联网的手作网页美学，适合喜欢复古网页文化、想给个人站点添加怀旧装饰的玩家。
 rss:
 permalink:
+
 ---
 
-## adriansblinkecollection是什么
+## 什么是 blinkie
 
-adriansblinkecollection属于实用工具与资源站点，主要提供资料检索、软件与素材获取等能力。很多用户用adriansblinkecollection来获取实用资源，也可以通过它完成处理日常任务。作为常见的实用工具，adriansblinkecollection在易用性和功能覆盖上各有特点。
+Blinkie 指早期个人网页上常见的闪烁小图标，通常是十几像素的 GIF 动画，配上点击这里、施工中等字样，一闪一闪地贴在页面边角。这个站点把这些老物件集中收藏起来，按普通 blinkie 等类别陈列，访客可以直接预览效果，挑中喜欢的再为自己的网页所用。
 
-## adriansblinkecollection能做什么
+## 复古网页美学的价值
 
-日常使用中，adriansblinkecollection可以胜任资料检索和软件与素材获取。需要社区交流时，adriansblinkecollection也提供了对应入口。无论是获取实用资源还是处理日常任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用adriansblinkecollection
-
-打开adriansblinkecollection官网（https://adriansblinkiecollection.neocities.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+在极简设计大行其道的今天，这类闪烁图标反而成了一种个性表达。站点宿主 Neocities 本身就鼓励用户手工编写 HTML、自由布置页面，blinkie 正是那种复古 web 1.0 氛围的点睛之笔。想做有年代感的个人主页、收藏页或同人站点，这里能快速找到成套素材，也适合作为研究早期网络视觉文化的样本。

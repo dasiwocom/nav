@@ -1,22 +1,20 @@
 ---
+
 name: ProcessOn
 url: https://www.processon.com/
 open:
 tags: [流程图, 浏览器工具]
 logo: attachments/logos/processon-com.webp
-description: ProcessOn是在线工具，支持文本与代码工具、浏览器内直接处理任务等功能，适合图片处理、快速完成小任务。在ProcessOn官网可查看功能介绍、下载入口与使用说明。ProcessOn是常用的在线工具。
+description: ProcessOn 是国内老牌在线作图平台，流程图、思维导图、UML、ER 图、网络拓扑和甘特图都能画，支持多人实时协作与百万模板一键克隆，还可导出 Visio、PDF、SVG，适合产品、项目和教学团队。
 rss:
 permalink:
+
 ---
 
-## ProcessOn是什么
+## 从流程图到 UML 的多图形支持
 
-ProcessOn属于在线工具，主要提供无需安装软件、浏览器内直接处理任务等能力。很多用户用ProcessOn来图片处理，也可以通过它完成格式转换。作为常见的在线工具，ProcessOn在易用性和功能覆盖上各有特点。
+ProcessOn 支持流程图、思维导图、UML、ER 图、网络拓扑、甘特图和鱼骨图等多种专业图形，兼容 Markdown 与 LaTeX 公式，还能把图转成大纲、Word 或 PPT，适合产品、项目和技术团队表达复杂逻辑。
 
-## ProcessOn能做什么
+## 模板库、协作与格式互通
 
-日常使用中，ProcessOn可以胜任无需安装软件和浏览器内直接处理任务。需要文件与图片处理时，ProcessOn也提供了对应入口。无论是图片处理还是格式转换，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用ProcessOn
-
-打开ProcessOn官网（https://www.processon.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+百万模板库可一键克隆改造，团队版支持多人实时编辑、历史版本回溯和自定义组件库；导出覆盖 Visio、PDF、PNG、SVG，也能导入 Visio 与 Mermaid 格式，另有 AI 生成功能辅助起稿。

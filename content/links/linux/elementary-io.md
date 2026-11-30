@@ -1,22 +1,24 @@
 ---
+
 name: elementary OS
 url: https://elementary.io/
 open:
 tags: [系统软件]
 logo: attachments/logos/elementary-io.webp
-description: elementary OS是Linux 发行版与操作系统，支持社区文档支持、软件包管理等功能，适合学习与实验、日常桌面使用。在elementary OS官网可查看功能介绍、下载入口与使用说明。elementary OS是常用的Linux。
+description: elementary OS 基于 Ubuntu，以自研 Pantheon 桌面和 macOS 风格的简洁美观著称，配套 Files、Geary 等原生应用，采用按需付费下载。它强调克制一致的交互，适合喜欢优雅界面、追求轻快桌面的用户。
 rss:
 permalink:
+
 ---
 
-## elementary OS是什么
+## 设计优先的桌面
 
-elementary OS属于Linux 发行版与操作系统，主要提供安装与升级、系统镜像下载等能力。很多用户用elementary OS来搭建服务器，也可以通过它完成日常桌面使用。作为常见的Linux，elementary OS在易用性和功能覆盖上各有特点。
+elementary OS 的 Pantheon 桌面走极简路线：顶部栏、Dock、多任务视图和多款原生应用保持统一视觉语言，细节讲究。它基于 GNOME 技术但做了大量定制，目标是让 Linux 桌面开箱即用且好看，对审美有要求的用户很容易被吸引。
 
-## elementary OS能做什么
+## 原生应用与生态
 
-日常使用中，elementary OS可以胜任安装与升级和系统镜像下载。需要社区文档支持时，elementary OS也提供了对应入口。无论是搭建服务器还是日常桌面使用，都可以先在官网了解功能再决定是否深入使用。
+系统自带 Files 文件管理器、Geary 邮件、Notes 笔记、Photos 看图等应用，风格一致并深度集成。软件中心 AppCenter 采用按需付费模式，部分应用可自主定价支持开发者，形成独特的独立应用生态；同时兼容 Ubuntu 的软件源。
 
-## 如何使用elementary OS
+## 与 Ubuntu 的关系
 
-打开elementary OS官网（https://elementary.io/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+elementary OS 以 Ubuntu 的 LTS 为基础，继承其硬件兼容与软件生态，因此装软件、装驱动相对省心。它与 Linux Mint、Zorin OS 一样主打降低迁移门槛，但更强调设计感与简洁，适合愿意为界面质感买单、希望桌面安静好用的用户。

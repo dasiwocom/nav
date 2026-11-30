@@ -1,22 +1,20 @@
 ---
+
 name: ccswitch
 url: https://ccswitch.io/
 open:
 tags: [实用资源]
 logo: attachments/logos/ccswitch-io.webp
-description: ccswitch是实用工具与资源站点，支持资料检索、在线工具与查询等功能，适合处理日常任务、查找资料。在ccswitch官网可查看功能介绍、下载入口与使用说明。ccswitch是常用的实用工具。
+description: CC Switch 是开源免费的 AI 编程工具供应商管理平台，用一个桌面应用统一管理 Claude Code、Codex、Gemini CLI 等 16 款工具的 API 配置。它内置 90 多种供应商预设、支持格式转换的本地路由与用量统计，适合多工具、多供应商切换的开发者。
 rss:
 permalink:
+
 ---
 
-## ccswitch是什么
+## 一个界面管十六个工具
 
-ccswitch属于实用工具与资源站点，主要提供软件与素材获取、在线工具与查询等能力。很多用户用ccswitch来处理日常任务，也可以通过它完成获取实用资源。作为常见的实用工具，ccswitch在易用性和功能覆盖上各有特点。
+CC Switch 解决的是 AI 编程工具的配置碎片化：Claude Code、Codex、OpenCode、Kimi Code 等各有各的配置文件，切换供应商要手改 JSON、TOML 或环境变量。它把这些集中到一个界面，内置 90 多个预设（含 AWS Bedrock、NVIDIA NIM 和社区中转），选一个填 Key 即可切换，且只改动相关字段。
 
-## ccswitch能做什么
+## 路由、用量与安全
 
-日常使用中，ccswitch可以胜任软件与素材获取和在线工具与查询。需要资料检索时，ccswitch也提供了对应入口。无论是处理日常任务还是获取实用资源，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用ccswitch
-
-打开ccswitch官网（https://ccswitch.io/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+它的本地路由能在 Anthropic、OpenAI、Gemini 接口间自动转换，实现在 Claude Code 里用 GPT，并带熔断与故障转移，主供应商异常时自动切备用。用量统计按会话算 Token、缓存命中和成本，供应商卡片直接显示余额。基于 Tauri 2 构建，支持三平台，配置只存在本机，MIT 协议开源、代码可审计。

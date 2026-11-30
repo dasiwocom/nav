@@ -1,22 +1,20 @@
 ---
+
 name: JSON Crack
 url: https://jsoncrack.com/
 open:
 tags: [浏览器工具]
 logo: attachments/logos/jsoncrack-com.webp
-description: JSON Crack是在线工具，支持浏览器内直接处理任务、文本与代码工具等功能，适合图片处理、格式转换。在JSON Crack官网可查看功能介绍、下载入口与使用说明。JSON Crack是常用的在线工具。
+description: JSON Crack 是开源的 JSON 可视化工具，把嵌套数据渲染成可展开的交互树图，一眼看清层级关系，还能在 JSON、YAML、CSV、XML 间互转并生成 TypeScript 接口等代码，数据只在本地处理。
 rss:
 permalink:
+
 ---
 
-## JSON Crack是什么
+## 把嵌套数据摊开成可交互的树图
 
-JSON Crack属于在线工具，主要提供文件与图片处理、文本与代码工具等能力。很多用户用JSON Crack来快速完成小任务，也可以通过它完成格式转换。作为常见的在线工具，JSON Crack在易用性和功能覆盖上各有特点。
+JSON Crack 把层级很深的数据渲染成可展开的节点图，父子关系一眼看清，点节点还能定位到对应片段；数据可以粘贴、上传文件或填 URL 导入，处理全程在浏览器本地完成，不上传到服务器。
 
-## JSON Crack能做什么
+## 转换器与代码生成一应俱全
 
-日常使用中，JSON Crack可以胜任文件与图片处理和文本与代码工具。需要浏览器内直接处理任务时，JSON Crack也提供了对应入口。无论是快速完成小任务还是格式转换，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用JSON Crack
-
-打开JSON Crack官网（https://jsoncrack.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+除可视化，它支持 JSON、YAML、CSV、XML 互转，能从样例生成 TypeScript 接口、Go 结构体、Rust serde 和 JSON Schema，还能解码 JWT、执行 jq 查询，图表可导出 PNG、JPEG 或 SVG。

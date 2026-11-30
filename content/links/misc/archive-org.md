@@ -1,22 +1,20 @@
 ---
+
 name: Internet Archive
 url: https://archive.org/
 open:
 tags: [资料检索, 影音娱乐]
 logo: attachments/logos/archive-org.webp
-description: Internet Archive是实用工具与资源站点，支持软件与素材获取、在线工具与查询等功能，适合获取实用资源、处理日常任务。在Internet Archive官网可查看功能介绍、下载入口与使用说明。Internet Archive是常用的实用工具。
+description: Internet Archive 是非营利数字图书馆，以时光机 Wayback Machine 闻名，保存了海量网页历史快照，让用户回看网站过去的样子。它还收录图书、音视频、软件与游戏等数字资源，并提供免费借阅，适合查证资料、找回失效网页与研究人员使用。
 rss:
 permalink:
+
 ---
 
-## Internet Archive是什么
+## 时光机：找回消失的网页
 
-Internet Archive属于实用工具与资源站点，主要提供社区交流、资料检索等能力。很多用户用Internet Archive来获取实用资源，也可以通过它完成处理日常任务。作为常见的实用工具，Internet Archive在易用性和功能覆盖上各有特点。
+Wayback Machine 是 Internet Archive 最出名的功能。输入一个网址，就能按年份查看它被抓取的历史快照，页面改版前的模样、被删除的文章、失效的外链都可能在这里找到。写作者核对旧资料、开发者排查历史改动、或单纯想重温十几年前的老网站，都能靠时间轴定位到具体日期的版本。
 
-## Internet Archive能做什么
+## 数字图书馆与馆藏
 
-日常使用中，Internet Archive可以胜任社区交流和资料检索。需要软件与素材获取时，Internet Archive也提供了对应入口。无论是获取实用资源还是处理日常任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Internet Archive
-
-打开Internet Archive官网（https://archive.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+除网页存档外，Internet Archive 还收藏了数百万册可借阅的图书、老电影、绝版软件、街机游戏与历史音频。它承担了保存互联网记忆的公共角色，许多濒临消失的数字资料因它得以留存。部分内容受版权限制需注册后在线借阅，检索时留意每条资源的授权与开放状态即可。

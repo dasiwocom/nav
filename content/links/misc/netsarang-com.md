@@ -1,22 +1,20 @@
 ---
+
 name: Xshell / NetSarang
 url: https://www.netsarang.com/
 open:
 tags: [运维工具, 实用资源]
 logo: attachments/logos/netsarang-com.webp
-description: Xshell / NetSarang是实用工具与资源站点，支持在线工具与查询、社区交流等功能，适合处理日常任务、查找资料。在Xshell / NetSarang官网可查看功能介绍、下载入口与使用说明。Xshell / NetSarang是常用的实用工具。
+description: NetSarang 是老牌远程连接软件厂商，旗下 Xshell 是功能强大的 SSH 终端模拟器，配套 Xftp 文件传输和 Xlpd 打印工具，支持多标签会话、脚本与安全管理，个人非商业用途可免费使用，适合运维和开发人员远程登录服务器。
 rss:
 permalink:
+
 ---
 
-## Xshell / NetSarang是什么
+## Xshell 的会话与终端能力
 
-Xshell / NetSarang属于实用工具与资源站点，主要提供社区交流、软件与素材获取等能力。很多用户用Xshell / NetSarang来查找资料，也可以通过它完成获取实用资源。作为常见的实用工具，Xshell / NetSarang在易用性和功能覆盖上各有特点。
+Xshell 支持 SSH、Telnet、Rlogin 等协议，可保存大量服务器会话并分组管理，多标签窗口让同时连接多台主机更方便。终端支持自定义配色、字体和键位，配合脚本功能能自动执行重复的登录与检查操作。安全方面提供密钥认证和多种加密方式，适合连接生产环境的服务器。
 
-## Xshell / NetSarang能做什么
+## 配套工具与授权方式
 
-日常使用中，Xshell / NetSarang可以胜任社区交流和软件与素材获取。需要在线工具与查询时，Xshell / NetSarang也提供了对应入口。无论是查找资料还是获取实用资源，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Xshell / NetSarang
-
-打开Xshell / NetSarang官网（https://www.netsarang.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Xftp 负责安全的文件上传下载，界面是常见的双栏结构，和 Xshell 配合可在终端与图形化传输间切换；Xlpd 用于远程打印。厂商对个人和非商业使用提供免费授权，企业环境需购买许可。官网下载页区分免费版与商业版，按实际用途选择即可，建议从官方渠道获取安装包。

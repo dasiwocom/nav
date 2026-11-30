@@ -1,22 +1,20 @@
 ---
+
 name: motionsites
 url: https://motionsites.ai/
 open:
 tags: [设计素材, 设计工具]
 logo: attachments/logos/motionsites-ai.webp
-description: motionsites是实用工具与资源站点，支持在线工具与查询、社区交流等功能，适合处理日常任务、获取实用资源。在motionsites官网可查看功能介绍、下载入口与使用说明。motionsites是常用的实用工具。
+description: MotionSites 是一个展示高品质网页动效与 3D 模板的灵感站，收录滚动驱动的 3D 页面、作品集、落地页和电商展示等案例，并配套 AI 建站提示词，适合想做炫酷网页的设计师和前端开发者参考结构与交互。
 rss:
 permalink:
+
 ---
 
-## motionsites是什么
+## 动效模板能带来什么
 
-motionsites属于实用工具与资源站点，主要提供软件与素材获取、在线工具与查询等能力。很多用户用motionsites来获取实用资源，也可以通过它完成处理日常任务。作为常见的实用工具，motionsites在易用性和功能覆盖上各有特点。
+站点按类型陈列了大量网页案例，例如 Smoothie Slider、Particle Self、Card Tunnel 等，涵盖滚动驱动 3D、作品集、房地产和电商等场景。每个案例展示完整页面效果，能直观看到视差、旋转、卡片隧道等动效如何组织叙事。对做落地页或作品集的人来说，比翻零散截图更容易获得整体灵感。
 
-## motionsites能做什么
+## 从灵感到落地
 
-日常使用中，motionsites可以胜任软件与素材获取和在线工具与查询。需要社区交流时，motionsites也提供了对应入口。无论是获取实用资源还是处理日常任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用motionsites
-
-打开motionsites官网（https://motionsites.ai/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+MotionSites 的模板通常配合 AI 建站提示词使用，可借鉴案例的结构和动效描述，再交给生成式建站工具或前端框架实现。浏览时按 Food & Drink、Portfolio、SaaS 等标签筛选，能快速找到相近参考。它更偏向灵感资源，而非可直接下载的成品网站，适合有一定前端基础的设计者。

@@ -1,22 +1,20 @@
 ---
+
 name: Stack Overflow
 url: https://stackoverflow.com/
 open:
 tags: [技术社区, 资料检索]
 logo: attachments/logos/stackoverflow-com.webp
-description: Stack Overflow是实用工具与资源站点，支持资料检索、在线工具与查询等功能，适合获取实用资源、查找资料。在Stack Overflow官网可查看功能介绍、下载入口与使用说明。Stack Overflow是常用的实用工具。
+description: Stack Overflow 是全球最大的程序员问答社区，以提问、投票、声望和标签体系组织内容，答案经社区筛选后沉淀为可检索的知识库，覆盖面极广，适合开发者在遇到报错时快速检索现成答案或按规范提问。
 rss:
 permalink:
+
 ---
 
-## Stack Overflow是什么
+## 检索优先的使用方式
 
-Stack Overflow属于实用工具与资源站点，主要提供在线工具与查询、软件与素材获取等能力。很多用户用Stack Overflow来查找资料，也可以通过它完成处理日常任务。作为常见的实用工具，Stack Overflow在易用性和功能覆盖上各有特点。
+大多数问题在 Stack Overflow 上已有答案，搜索时贴上完整报错信息加上语言或框架名，通常比泛泛描述更快命中。高票回答和采纳答案经过社区验证，可信度较高；回答下的评论常补充边界条件和版本差异，值得一并阅读。
 
-## Stack Overflow能做什么
+## 提问规则与声望机制
 
-日常使用中，Stack Overflow可以胜任在线工具与查询和软件与素材获取。需要社区交流时，Stack Overflow也提供了对应入口。无论是查找资料还是处理日常任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Stack Overflow
-
-打开Stack Overflow官网（https://stackoverflow.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+提问要求聚焦、可复现，最好附最小示例代码和已尝试的方案，过于宽泛或重复的问题会被关闭。投票、采纳和编辑共同构成声望体系，贡献优质内容可逐步解锁权限。内容遵循知识共享许可，引用代码片段时留意许可证要求。

@@ -1,22 +1,20 @@
 ---
+
 name: Snapcraft
 url: https://snapcraft.io/
 open:
 tags: [应用下载]
 logo: attachments/logos/snapcraft-io.webp
-description: Snapcraft是应用商店，支持按分类浏览推荐、查看权限与系统要求等功能，适合发现新工具、安装常用软件。在Snapcraft官网可查看功能介绍、下载入口与使用说明。Snapcraft是常用的应用商店。
+description: Snapcraft 是 Canonical 推出的 Linux 应用打包与分发平台，snap 包自带依赖、可跨 Ubuntu 等发行版安装。它提供沙盒隔离、接口权限和按通道管理的自动更新，让开发者一次构建多端发布，用户则获得版本回滚能力。
 rss:
 permalink:
+
 ---
 
-## Snapcraft是什么
+## snap 包的跨发行版思路
 
-Snapcraft属于应用商店，主要提供查看权限与系统要求、按分类浏览推荐等能力。很多用户用Snapcraft来安装常用软件，也可以通过它完成更新已装应用。作为常见的应用商店，Snapcraft在易用性和功能覆盖上各有特点。
+Snapcraft 是 Canonical 围绕 snap 格式搭建的打包与分发平台。snap 把应用与依赖一起封装，可安装到 Ubuntu、Debian、Fedora 等发行版，并借助 confinement 沙盒限制权限。对开发者来说，一次构建即可覆盖多个发行版，省去逐发行版适配的麻烦。
 
-## Snapcraft能做什么
+## 通道、接口与日常操作
 
-日常使用中，Snapcraft可以胜任查看权限与系统要求和按分类浏览推荐。需要版本更新管理时，Snapcraft也提供了对应入口。无论是安装常用软件还是更新已装应用，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Snapcraft
-
-打开Snapcraft官网（https://snapcraft.io/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择应用下载时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+snap 用 stable、candidate、beta、edge 四个通道管理版本，可切换尝鲜或回退。接口机制让应用受控访问摄像头、网络和家目录，snap connections 可查看授权。安装、更新、回滚用 snap install、snap refresh、snap revert 命令即可。

@@ -1,22 +1,24 @@
 ---
+
 name: Adobe Fonts
 url: https://fonts.adobe.com/
 open:
 tags: [设计工具, 排版设计]
 logo: attachments/logos/fonts-adobe-com.webp
-description: Adobe Fonts是字体资源平台，支持字体检索与预览、中西文字体分类等功能，适合网页排版、设计海报。在Adobe Fonts官网可查看功能介绍、下载入口与使用说明。Adobe Fonts是常用的字体下载。
+description: Adobe Fonts 是 Adobe 的字体订阅服务，随 Creative Cloud 附带，收录数千款知名厂商高品质字体，可在 PS、AI 中一键同步启用，授权覆盖网页与商业项目，适合设计师与 Creative Cloud 订阅用户。
 rss:
 permalink:
+
 ---
 
-## Adobe Fonts是什么
+## 随 Creative Cloud 附赠的字体库
 
-Adobe Fonts属于字体资源平台，主要提供在线试用、下载与授权说明等能力。很多用户用Adobe Fonts来设计海报，也可以通过它完成网页排版。作为常见的字体下载，Adobe Fonts在易用性和功能覆盖上各有特点。
+Adobe Fonts 随 Creative Cloud 订阅提供，收录了数千款来自 Linotype、Monotype、ITC 等厂商的正版字体，品质与完整度都很高。对已经订阅 PS、AI、InDesign 的设计师来说，相当于免费获得一个庞大的正版字体库。
 
-## Adobe Fonts能做什么
+## 一键同步与跨项目授权
 
-日常使用中，Adobe Fonts可以胜任在线试用和下载与授权说明。需要中西文字体分类时，Adobe Fonts也提供了对应入口。无论是设计海报还是网页排版，都可以先在官网了解功能再决定是否深入使用。
+字体通过 Creative Cloud 桌面应用同步到系统，在 PS、AI 里直接在字体列表选择即可使用，无需单独下载安装。授权允许用于印刷品、logo、视频和社交媒体图等商业作品，省去逐款购买授权的麻烦，适合商业设计项目。
 
-## 如何使用Adobe Fonts
+## 网页字体嵌入
 
-打开Adobe Fonts官网（https://fonts.adobe.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择免费字体时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+除桌面设计，Adobe Fonts 还支持网页字体嵌入：创建 Web 项目后生成一段 CSS 链接，即可在网站里调用授权字体，并按域名管理授权。这样前端与平面设计可共用同一套字体，适合需要品牌字体统一落地的团队。

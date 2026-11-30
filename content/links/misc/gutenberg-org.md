@@ -1,22 +1,20 @@
 ---
+
 name: Project Gutenberg
 url: https://www.gutenberg.org/
 open:
 tags: [学术资源, 影音娱乐]
 logo: attachments/logos/gutenberg-org.webp
-description: Project Gutenberg是实用工具与资源站点，支持在线工具与查询、软件与素材获取等功能，适合处理日常任务、查找资料。在Project Gutenberg官网可查看功能介绍、下载入口与使用说明。Project Gutenberg是常用的实用工具。
+description: Project Gutenberg 是历史最悠久的数字图书馆，收录大量版权过期的英文及多语种经典著作，提供 EPUB、Kindle、HTML 等格式免费下载，全部由志愿者维护，适合想读原版文学名著、找公版书做研究的读者。
 rss:
 permalink:
+
 ---
 
-## Project Gutenberg是什么
+## 公版书与多格式下载
 
-Project Gutenberg属于实用工具与资源站点，主要提供资料检索、社区交流等能力。很多用户用Project Gutenberg来获取实用资源，也可以通过它完成查找资料。作为常见的实用工具，Project Gutenberg在易用性和功能覆盖上各有特点。
+古登堡计划的核心是把进入公有领域的书籍数字化并免费发布，因此常见的十九世纪以前欧美文学、哲学和历史著作都能找到英文原文。每本书的页面通常提供多种格式：EPUB 适配多数阅读器，Kindle 格式方便亚马逊设备，HTML 可直接在浏览器打开，部分书目还附带插图扫描版。下载完全免费，也没有账号门槛。
 
-## Project Gutenberg能做什么
+## 检索技巧与志愿者项目
 
-日常使用中，Project Gutenberg可以胜任资料检索和社区交流。需要软件与素材获取时，Project Gutenberg也提供了对应入口。无论是获取实用资源还是查找资料，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Project Gutenberg
-
-打开Project Gutenberg官网（https://www.gutenberg.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+站内可按书名、作者检索，也能浏览热门榜单和语言分类；想找某本中文书时，注意它未必有中文译本，收录的多为原文版本。网站长期依靠全球志愿者录入和校对，读完一本书若发现文字错误，可以通过项目页面参与纠错或捐助。对研究者来说，这里能稳定获取不带二次改编的原始文本。

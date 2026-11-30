@@ -1,22 +1,21 @@
 ---
+
 name: Phosphor Icons
 url: https://phosphoricons.com/
 open:
 tags: [设计素材, 设计资源]
 logo: attachments/logos/phosphoricons-com.webp
-description: Phosphor Icons是图标与设计素材库，支持图标检索与预览、授权信息查询等功能，适合PPT 配图、界面设计。在Phosphor Icons官网可查看功能介绍、下载入口与使用说明。Phosphor Icons是常用的图标库。
+description: Phosphor Icons 是一套开源免费的矢量图标库，提供六种字重和两种风格共数千枚图标，采用统一的视觉语言设计，支持 SVG、字体和 React、Vue 等组件包调用，适合追求风格一致性和灵活性的 UI 设计师与前端开发者。
 rss:
 permalink:
+
 ---
 
-## Phosphor Icons是什么
+## 六种字重统一风格
+Phosphor 最大的特点是同一套图标提供 thin、light、regular、bold、fill、duotone 六种字重与风格，共计数千枚。无论做轻量界面还是强调态，都能保持线条和圆角的统一调性，避免了混用多套图标导致的视觉割裂。
 
-Phosphor Icons属于图标与设计素材库，主要提供授权信息查询、风格与分类筛选等能力。很多用户用Phosphor Icons来前端开发，也可以通过它完成PPT 配图。作为常见的图标库，Phosphor Icons在易用性和功能覆盖上各有特点。
+## 开源许可与多框架支持
+项目采用 MIT 许可，可免费用于商业项目。除 SVG 和图标字体外，官方维护 React、Vue、Flutter 等组件包，开发者按框架安装依赖即可按需引入图标，配合 tree-shaking 只打包用到的部分。
 
-## Phosphor Icons能做什么
-
-日常使用中，Phosphor Icons可以胜任授权信息查询和风格与分类筛选。需要SVG/矢量下载时，Phosphor Icons也提供了对应入口。无论是前端开发还是PPT 配图，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Phosphor Icons
-
-打开Phosphor Icons官网（https://phosphoricons.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择矢量图标时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+## 适合系统化设计
+由于图标家族风格高度一致、字重齐全，Phosphor 特别适合需要建立设计系统的团队：从导航、按钮到状态提示都能取自同一套语言，缩放改色也不失真，是兼顾美观与工程效率的选择。

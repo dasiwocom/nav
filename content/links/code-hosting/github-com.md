@@ -1,22 +1,24 @@
 ---
+
 name: GitHub
 url: https://github.com/
 open:
 tags: [版本控制, 效率工具]
 logo: attachments/logos/github-com.svg
-description: GitHub是代码托管与协作平台，支持问题跟踪与 Wiki、版本与分支管理等功能，适合团队协作开发、备份代码。在GitHub官网可查看功能介绍、下载入口与使用说明。GitHub是常用的代码托管。
+description: GitHub 是全球最大的 Git 代码托管与协作平台，以仓库、Pull Request、Issue 和 Discussions 构成开源协作核心，内置 Actions 自动化流水线、Codespaces 云端开发环境和 Copilot AI 编程助手，适合开源作者、企业研发团队与求职者展示代码。
 rss:
 permalink:
+
 ---
 
-## GitHub是什么
+## 以 Pull Request 为核心的协作
 
-GitHub属于代码托管与协作平台，主要提供Git 仓库托管、问题跟踪与 Wiki等能力。很多用户用GitHub来托管开源项目，也可以通过它完成备份代码。作为常见的代码托管，GitHub在易用性和功能覆盖上各有特点。
+GitHub 把代码评审、议题讨论和版本发布集中在仓库里，Pull Request 支持逐行评论、状态检查和分支保护规则，确保合并前通过测试。Issues、Projects 看板和 Discussions 让需求、缺陷与讨论都有迹可循，成为全球开源项目的协作中枢。
 
-## GitHub能做什么
+## Actions 与云端开发
 
-日常使用中，GitHub可以胜任Git 仓库托管和问题跟踪与 Wiki。需要合并请求与代码评审时，GitHub也提供了对应入口。无论是托管开源项目还是备份代码，都可以先在官网了解功能再决定是否深入使用。
+Actions 用仓库内的 YAML 工作流实现构建、测试、发布自动化，市场里有大量可复用 Action。Codespaces 提供开箱即用的云端开发环境，免配置即可编码；GitHub Pages 则可把仓库直接发布为静态站点，文档与博客托管非常方便，还支持绑定自定义域名。
 
-## 如何使用GitHub
+## 开源身份与 AI 助手
 
-打开GitHub官网（https://github.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择Git 仓库时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+GitHub 的 star、fork 和贡献图谱被视为开发者的技术名片，很多招聘方和开源社区都会参考，清晰的 README 与 Issue 互动也能为项目加分。Copilot 在编辑器内提供代码补全、注释生成与对话式改写，深度集成在 GitHub 生态中，适合希望提升日常编码效率的开发者。

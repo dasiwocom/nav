@@ -1,22 +1,21 @@
 ---
+
 name: Product Hunt
 url: https://www.producthunt.com/
 open:
 tags: [资讯阅读]
 logo: attachments/logos/producthunt-com.webp
-description: Product Hunt是新闻资讯平台，支持实时资讯、热门话题榜单等功能，适合了解时事、跟踪行业动态。在Product Hunt官网可查看功能介绍、下载入口与使用说明。Product Hunt是常用的新闻资讯。
+description: Product Hunt 是面向新产品发现的社区平台，创作者每天在此发布新产品，用户通过投票、评论和收藏交流，涵盖工具、应用、硬件和 AI 项目，适合想第一时间发现新鲜产品、追踪创业趋势的科技爱好者与 Maker。
 rss:
 permalink:
+
 ---
 
-## Product Hunt是什么
+## 每日新品发布榜
+Product Hunt 以每日新产品为核心，创作者在页面上发布产品并撰写介绍，用户投票决定排名。榜单按日更新，形成发现新工具的高效途径，许多知名产品都是从这里获得早期关注。
 
-Product Hunt属于新闻资讯平台，主要提供行业动态、热门话题榜单等能力。很多用户用Product Hunt来了解时事，也可以通过它完成阅读科技资讯。作为常见的新闻资讯，Product Hunt在易用性和功能覆盖上各有特点。
+## 社区反馈与 Maker 互动
+每条产品下都有评论区和打分，用户可提问、提建议，Maker 常亲自回复。这种即时反馈对验证想法、改进产品很有价值，也让 Product Hunt 成为创业者发布作品、获取第一批用户的舞台。
 
-## Product Hunt能做什么
-
-日常使用中，Product Hunt可以胜任行业动态和热门话题榜单。需要实时资讯时，Product Hunt也提供了对应入口。无论是了解时事还是阅读科技资讯，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Product Hunt
-
-打开Product Hunt官网（https://www.producthunt.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择资讯阅读时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+## 发现工具与趋势
+对普通用户，Product Hunt 是寻找效率工具、AI 应用和设计资源的宝库；对从业者，上榜产品的类型变化能反映当下创业与技术的热点方向。配合邮件订阅或浏览器插件，可以每天轻松浏览新品。

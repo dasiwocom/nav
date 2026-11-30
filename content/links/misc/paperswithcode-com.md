@@ -1,22 +1,20 @@
 ---
+
 name: Papers with Code
 url: https://paperswithcode.com/
 open:
 tags: [数据服务, 实用资源]
 logo: attachments/logos/paperswithcode-com.webp
-description: Papers with Code是实用工具与资源站点，支持资料检索、软件与素材获取等功能，适合查找资料、处理日常任务。在Papers with Code官网可查看功能介绍、下载入口与使用说明。Papers with Code是常用的实用工具。
+description: Papers with Code 是机器学习研究索引平台，把论文与对应的开源代码、数据集和排行榜关联起来，可按任务、模型或数据集浏览，并展示各基准上的最新成绩，适合研究者追踪前沿进展、找实现代码和复现实验。
 rss:
 permalink:
+
 ---
 
-## Papers with Code是什么
+## 论文、代码与排行榜联动
 
-Papers with Code属于实用工具与资源站点，主要提供在线工具与查询、社区交流等能力。很多用户用Papers with Code来查找资料，也可以通过它完成处理日常任务。作为常见的实用工具，Papers with Code在易用性和功能覆盖上各有特点。
+平台的核心是把“读论文”和“找代码”连在一起：每篇论文条目会列出作者提供的官方实现或社区复现代码，并标注所属任务与数据集。点开某个任务页面，可以看到该任务下的方法列表和基准测试成绩，按指标排序就能了解当前效果最好的方案。想复现一篇论文时，从这里的仓库链接入手通常比自己搜索更准确。
 
-## Papers with Code能做什么
+## 数据集与趋势追踪
 
-日常使用中，Papers with Code可以胜任在线工具与查询和社区交流。需要软件与素材获取时，Papers with Code也提供了对应入口。无论是查找资料还是处理日常任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Papers with Code
-
-打开Papers with Code官网（https://paperswithcode.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+数据集页面汇总了常用基准的规模、类别划分和下载入口，方便评估实验设置是否合理。首页的 Trending 和最新论文按热度与时间更新，适合每天快速扫一遍领域动态。按模型或任务关键词检索，可找到同一方向的多篇工作对比思路。对刚进入机器学习领域的人来说，这是了解某个任务当前水平的快捷入口。

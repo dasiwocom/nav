@@ -1,22 +1,20 @@
 ---
+
 name: Excalidraw
 url: https://excalidraw.com/
 open:
 tags: [流程图, 浏览器工具]
 logo: attachments/logos/excalidraw-com.webp
-description: Excalidraw是在线工具，支持无需安装软件、文件与图片处理等功能，适合快速完成小任务、格式转换。在Excalidraw官网可查看功能介绍、下载入口与使用说明。Excalidraw是常用的在线工具。
+description: Excalidraw 是开源的手绘风在线白板，画出的框图和箭头带着潦草笔触，适合快速勾草图、画架构图和原型；场景默认存在浏览器本地，协作链接端到端加密，还能导出 PNG 与 SVG。
 rss:
 permalink:
+
 ---
 
-## Excalidraw是什么
+## 手绘风格降低画图的心理门槛
 
-Excalidraw属于在线工具，主要提供文件与图片处理、文本与代码工具等能力。很多用户用Excalidraw来格式转换，也可以通过它完成快速完成小任务。作为常见的在线工具，Excalidraw在易用性和功能覆盖上各有特点。
+Excalidraw 是开源在线白板，画出的矩形、箭头和文字自带潦草手绘笔触，草图看起来不精致却特别适合表达尚未定型的想法；内置图形库、便签与斜视角绘图，可用来画架构图、流程图和页面原型。
 
-## Excalidraw能做什么
+## 本地存储与端到端加密的协作链接
 
-日常使用中，Excalidraw可以胜任文件与图片处理和文本与代码工具。需要浏览器内直接处理任务时，Excalidraw也提供了对应入口。无论是格式转换还是快速完成小任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Excalidraw
-
-打开Excalidraw官网（https://excalidraw.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+场景默认保存在浏览器本地，分享时生成的协作链接内容端到端加密，服务端看不到画了什么；作品可导出 PNG、SVG，也支持深色模式和 LaTeX 公式，适合注重隐私的团队远程头脑风暴。

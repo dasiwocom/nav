@@ -1,22 +1,24 @@
 ---
+
 name: Red Hat
 url: https://www.redhat.com/
 open:
 tags: [系统软件]
 logo: attachments/logos/redhat-com.webp
-description: Red Hat是Linux 发行版与操作系统，支持系统镜像下载、软件包管理等功能，适合学习与实验、搭建服务器。在Red Hat官网可查看功能介绍、下载入口与使用说明。Red Hat是常用的Linux。
+description: 红帽是企业级开源厂商，以 RHEL 奠定服务器市场地位，并通过 OpenShift、Ansible 覆盖容器、自动化与混合云。官网提供产品、订阅、培训与认证信息，适合需要商业支持与合规保障的企业 IT 团队。
 rss:
 permalink:
+
 ---
 
-## Red Hat是什么
+## 订阅模式与支持
 
-Red Hat属于Linux 发行版与操作系统，主要提供社区文档支持、软件包管理等能力。很多用户用Red Hat来学习与实验，也可以通过它完成日常桌面使用。作为常见的Linux，Red Hat在易用性和功能覆盖上各有特点。
+红帽的商业模式是订阅而非授权费：用户付费获得 RHEL 等产品的更新、安全补丁、技术支持与知识库访问。官网说明订阅内容与生命周期，企业可据此规划合规与预算。这种开源代码加商业服务的模式成为行业范本。
 
-## Red Hat能做什么
+## 产品矩阵
 
-日常使用中，Red Hat可以胜任社区文档支持和软件包管理。需要系统镜像下载时，Red Hat也提供了对应入口。无论是学习与实验还是日常桌面使用，都可以先在官网了解功能再决定是否深入使用。
+除了旗舰 RHEL，红帽提供 OpenShift 容器平台、Ansible 自动化运维、Red Hat OpenStack 与中间件等，覆盖从基础架构到云原生应用的全栈需求。官网的产品页与文档中心是了解各组件定位、评估技术栈的入口。
 
-## 如何使用Red Hat
+## 认证与生态
 
-打开Red Hat官网（https://www.redhat.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+红帽认证（RHCSA、RHCE 等）在运维求职市场认可度高，官网提供培训路径、考试信息与学习资源。RHEL 的上游 Fedora 与社区项目 Ansible、OpenShift Origin 也对外公开，开发者可先体验社区版再决定是否采用商业订阅。

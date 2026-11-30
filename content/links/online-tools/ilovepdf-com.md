@@ -1,22 +1,20 @@
 ---
+
 name: iLovePDF
 url: https://www.ilovepdf.com/
 open:
 tags: [PDF, 浏览器工具]
 logo: attachments/logos/ilovepdf-com.webp
-description: iLovePDF是在线工具，支持无需安装软件、文件与图片处理等功能，适合快速完成小任务、格式转换。在iLovePDF官网可查看功能介绍、下载入口与使用说明。iLovePDF是常用的在线工具。
+description: iLovePDF 是覆盖全流程的 PDF 在线工具箱，合并拆分压缩、与 Office 和图片互转、加水印页码、加密解锁和 OCR 识别都能在网页完成，免费版有每日次数限制，适合日常处理文档的人。
 rss:
 permalink:
+
 ---
 
-## iLovePDF是什么
+## 从合并拆分到格式互转的一条龙
 
-iLovePDF属于在线工具，主要提供浏览器内直接处理任务、文本与代码工具等能力。很多用户用iLovePDF来图片处理，也可以通过它完成格式转换。作为常见的在线工具，iLovePDF在易用性和功能覆盖上各有特点。
+iLovePDF 把常见的 PDF 操作都收进网页：合并、拆分、压缩、旋转、加页码、水印、加密解锁，以及与 Word、Excel、PPT、JPG 的双向转换，还有编辑和 OCR，处理完直接下载，不用安装软件。
 
-## iLovePDF能做什么
+## 免费额度与桌面批处理的取舍
 
-日常使用中，iLovePDF可以胜任浏览器内直接处理任务和文本与代码工具。需要无需安装软件时，iLovePDF也提供了对应入口。无论是图片处理还是格式转换，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用iLovePDF
-
-打开iLovePDF官网（https://www.ilovepdf.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+免费账号每天有操作次数和单文件大小限制，重度用户需要订阅 Premium；它也提供桌面客户端支持批量处理多个文件，适合经常整理合同、报表并需要统一格式的办公人群。

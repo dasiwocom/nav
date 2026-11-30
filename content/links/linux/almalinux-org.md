@@ -1,22 +1,24 @@
 ---
+
 name: AlmaLinux
 url: https://almalinux.org/
 open:
 tags: [Linux, 系统软件]
 logo: attachments/logos/almalinux-org.webp
-description: AlmaLinux是Linux 发行版与操作系统，支持系统镜像下载、社区文档支持等功能，适合搭建服务器、日常桌面使用。在AlmaLinux官网可查看功能介绍、下载入口与使用说明。AlmaLinux是常用的Linux。
+description: AlmaLinux 是社区拥有、永久免费的企业级 Linux，由 AlmaLinux OS 基金会治理，与 RHEL 二进制兼容，是 CentOS 停服后的稳定替代。支持 x86_64、ARM 及主流云平台，适合需要长期稳定服务器的企业与运维。
 rss:
 permalink:
+
 ---
 
-## AlmaLinux是什么
+## 为何诞生与如何治理
 
-AlmaLinux属于Linux 发行版与操作系统，主要提供软件包管理、社区文档支持等能力。很多用户用AlmaLinux来搭建服务器，也可以通过它完成日常桌面使用。作为常见的Linux，AlmaLinux在易用性和功能覆盖上各有特点。
+CentOS Linux 稳定版停止开发后，AlmaLinux 由 CloudLinux 发起并于 2021 年交由非营利的 AlmaLinux OS 基金会治理，承诺永久免费、社区主导。2023 年起其目标从下游重建 RHEL 调整为保持与 RHEL 二进制兼容，应用与内核模块可无缝运行。
 
-## AlmaLinux能做什么
+## 迁移与安全工具
 
-日常使用中，AlmaLinux可以胜任软件包管理和社区文档支持。需要系统镜像下载时，AlmaLinux也提供了对应入口。无论是搭建服务器还是日常桌面使用，都可以先在官网了解功能再决定是否深入使用。
+官网提供 almalinux-deploy 脚本，可将 CentOS 7/8 原地迁移为 AlmaLinux，跨大版本升级则用 ELevate 工具。安全方面提供 Errata 勘误、GPG 签名、OpenSCAP/OVAL 合规审计与 SBOM 软件物料清单，9.2 版还通过了 FIPS 140-3 认证。
 
-## 如何使用AlmaLinux
+## 版本与镜像选择
 
-打开AlmaLinux官网（https://almalinux.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+AlmaLinux 8 系列维护到 2029 年、9 系列到 2032 年，适合长期生产部署。官网提供 ISO、云镜像（AWS、Azure、GCP 等）、容器镜像、Vagrant 盒子及树莓派、WSL 版本，x86_64、aarch64、ppc64le、s390x 多架构覆盖。

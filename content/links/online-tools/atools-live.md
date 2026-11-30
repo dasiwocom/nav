@@ -1,22 +1,20 @@
 ---
+
 name: 纯粹工具站 Atools
 url: https://www.atools.live/zh-cn
 open:
 tags: [浏览器工具]
 logo: attachments/logos/atools-live.svg
-description: 纯粹工具站 Atools是在线工具，支持无需安装软件、浏览器内直接处理任务等功能，适合快速完成小任务、图片处理。在纯粹工具站 Atools官网可查看功能介绍、下载入口与使用说明。纯粹工具站 Atools是常用的在线工具。
+description: 纯粹工具站 Atools 主打本地运行，从 JSON 转各类语言结构体、哈希与加密、音视频格式转换，到图片超分放大和文档压缩，全部在浏览器前端完成、文件不上传，适合注重隐私的开发者和办公用户。
 rss:
 permalink:
+
 ---
 
-## 纯粹工具站 Atools是什么
+## 开发者的格式与加密工具箱
 
-纯粹工具站 Atools属于在线工具，主要提供浏览器内直接处理任务、无需安装软件等能力。很多用户用纯粹工具站 Atools来图片处理，也可以通过它完成快速完成小任务。作为常见的在线工具，纯粹工具站 Atools在易用性和功能覆盖上各有特点。
+纯粹工具站 Atools 提供 JSON 与 TOML、INI、YAML 互转，能从样例 JSON 生成 Go struct、C# 类、TypeScript 接口或 Rust serde，还有 JWT、CSP、Cron 表达式生成器和 bcrypt、Argon2 哈希校验，全部在浏览器前端完成。
 
-## 纯粹工具站 Atools能做什么
+## 文件不离开浏览器的媒体处理
 
-日常使用中，纯粹工具站 Atools可以胜任浏览器内直接处理任务和无需安装软件。需要文本与代码工具时，纯粹工具站 Atools也提供了对应入口。无论是图片处理还是快速完成小任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用纯粹工具站 Atools
-
-打开纯粹工具站 Atools官网（https://www.atools.live/zh-cn）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+它的视频格式转换、音频转码与 GIF 优化借助 ffmpeg.wasm 本地运行，图片超分支持 2×/3× 放大并优先调用 WebGPU 加速；Word、PPT 压缩和 DOCX 转 PDF 同样在本地解析，适合处理敏感文件又不想上传到第三方服务器。

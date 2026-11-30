@@ -1,22 +1,24 @@
 ---
+
 name: Alpine Linux
 url: https://alpinelinux.org/
 open:
 tags: [Linux, 系统软件]
 logo: attachments/logos/alpinelinux-org.svg
-description: Alpine Linux是Linux 发行版与操作系统，支持软件包管理、安装与升级等功能，适合搭建服务器、学习与实验。在Alpine Linux官网可查看功能介绍、下载入口与使用说明。Alpine Linux是常用的Linux。
+description: Alpine Linux 是基于 musl libc 与 BusyBox 的轻量安全发行版，基础镜像数 MB，采用只读根文件系统和 APK 包管理。因体积小、攻击面低，它是 Docker 容器和嵌入式设备的热门选择，适合追求精简的运维与开发者。
 rss:
 permalink:
+
 ---
 
-## Alpine Linux是什么
+## 轻量的代价与取舍
 
-Alpine Linux属于Linux 发行版与操作系统，主要提供社区文档支持、软件包管理等能力。很多用户用Alpine Linux来日常桌面使用，也可以通过它完成学习与实验。作为常见的Linux，Alpine Linux在易用性和功能覆盖上各有特点。
+Alpine 用 musl libc 替代 glibc、用 BusyBox 整合常用命令，把基础系统压到几 MB，容器镜像也远小于 Debian 系。代价是与 glibc 生态存在兼容性差异，部分预编译二进制、DNS 解析行为和字体渲染与主流发行版不同，迁移时需测试验证。
 
-## Alpine Linux能做什么
+## 安全设计
 
-日常使用中，Alpine Linux可以胜任社区文档支持和软件包管理。需要系统镜像下载时，Alpine Linux也提供了对应入口。无论是日常桌面使用还是学习与实验，都可以先在官网了解功能再决定是否深入使用。
+默认以只读根文件系统（tmpfs）运行，系统重启后回到初始状态，减少持久化篡改风险；包管理用 apk，工具精简、依赖清晰。官网提供强化内核与相关安全选项，适合对安全基线要求高的场景。
 
-## 如何使用Alpine Linux
+## 典型用途
 
-打开Alpine Linux官网（https://alpinelinux.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Alpine 常作为 Docker 官方镜像的基础层，用来构建极小容器；也活跃于路由器、防火墙和嵌入式设备。官网文档覆盖从 U 盘启动安装到 APK 使用、从容器调优到 init 系统，是运维做最小化部署时的实用参考。

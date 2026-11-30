@@ -1,22 +1,24 @@
 ---
+
 name: dbeaver
 url: https://dbeaver.io
 open:
 tags: [数据管理]
 logo: attachments/logos/dbeaver-io.webp
-description: dbeaver是数据库与数据管理工具，支持导入导出与备份、跨平台连接等功能，适合搭建应用数据层、本地开发调试。在dbeaver官网可查看功能介绍、下载入口与使用说明。dbeaver是常用的数据库。
+description: DBeaver 是一款免费开源的通用数据库管理工具，基于 Java/Eclipse 开发，通过统一界面连接 MySQL、PostgreSQL、SQL Server、SQLite 等数十种数据库，提供 SQL 编辑器、数据编辑、ERD 图和数据导入导出，适合开发者与数据分析师日常查库。
 rss:
 permalink:
+
 ---
 
-## dbeaver是什么
+## 一个工具连接多种数据库
 
-dbeaver属于数据库与数据管理工具，主要提供可视化管理界面、跨平台连接等能力。很多用户用dbeaver来管理线上数据库，也可以通过它完成本地开发调试。作为常见的数据库，dbeaver在易用性和功能覆盖上各有特点。
+DBeaver 社区版免费且跨平台，最大的价值在于用同一套操作连接关系型数据库：MySQL、PostgreSQL、SQL Server、SQLite 等都在支持之列。切换项目时不必更换客户端，连接配置还能通过 SSH 隧道安全访问远程库，跨库查询与迁移也十分顺手。
 
-## dbeaver能做什么
+## SQL 编辑与数据操作
 
-日常使用中，dbeaver可以胜任可视化管理界面和跨平台连接。需要导入导出与备份时，dbeaver也提供了对应入口。无论是管理线上数据库还是本地开发调试，都可以先在官网了解功能再决定是否深入使用。
+内置 SQL 编辑器支持语法高亮、自动补全、执行计划查看和结果集分页；数据编辑器可像表格一样直接增删改查、过滤排序，并把结果导出为 CSV、Excel 或 SQL 脚本。ERD 图能可视化表结构与外键关系，帮助快速理解陌生库。
 
-## 如何使用dbeaver
+## 社区版与专业版之别
 
-打开dbeaver官网（https://dbeaver.io）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择数据库管理时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+社区版已覆盖日常查询与维护，专业版则补充 NoSQL（MongoDB、Redis）、云数据库、ODBC 连接、任务调度和视觉化查询构建器，并加入 AI Chat 辅助写 SQL。个人开发者用社区版足够，企业需要管理混合数据源时可考虑专业版。

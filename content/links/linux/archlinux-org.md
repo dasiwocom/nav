@@ -1,22 +1,24 @@
 ---
+
 name: Arch Linux
 url: https://archlinux.org/
 open: new-tab
 tags: [Linux, 滚动发行, ArchWiki]
 logo: attachments/logos/archlinux-org.webp
-description: Arch Linux是Linux 发行版与操作系统，支持社区文档支持、安装与升级等功能，适合日常桌面使用、搭建服务器。在Arch Linux官网可查看功能介绍、下载入口与使用说明。Arch Linux是常用的Linux。
+description: Arch Linux 是坚持简洁与滚动更新的 Linux 发行版，采用 pacman 与 AUR 用户仓库，配有详尽的 ArchWiki。它面向愿意动手配置的高级用户，滚动发布让软件保持较新，适合喜欢定制与深度理解系统的玩家。
 rss:
 permalink:
+
 ---
 
-## Arch Linux是什么
+## 滚动更新与 pacman
 
-Arch Linux属于Linux 发行版与操作系统，主要提供软件包管理、安装与升级等能力。很多用户用Arch Linux来日常桌面使用，也可以通过它完成搭建服务器。作为常见的Linux，Arch Linux在易用性和功能覆盖上各有特点。
+Arch 没有传统的大版本升级，系统通过 pacman 持续滚动更新，内核、驱动与应用保持较新状态。日常维护常用 pacman -Syu 同步并升级整个系统；官方提醒更新前查看首页新闻，避免部分需要手动干预的情况导致更新失败。
 
-## Arch Linux能做什么
+## AUR 的力量与风险
 
-日常使用中，Arch Linux可以胜任软件包管理和安装与升级。需要社区文档支持时，Arch Linux也提供了对应入口。无论是日常桌面使用还是搭建服务器，都可以先在官网了解功能再决定是否深入使用。
+Arch User Repository（AUR）由用户提交 PKGBUILD 脚本，几乎能找到任何软件，是 Arch 生态最具特色的部分。但 AUR 包未经官方审核，安装前应阅读 PKGBUILD 源码与投票评论；makepkg 从源码构建也要求本地具备编译工具链。
 
-## 如何使用Arch Linux
+## ArchWiki 的价值
 
-打开Arch Linux官网（https://archlinux.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+很多人把 ArchWiki 当通用 Linux 技术百科：从 NetworkManager、btrfs 快照到 KDE 配置、内核参数，文档更新快、细节丰富，即使不用 Arch 也常被引用。官网强调 KISS 原则与用户自主配置，适合愿意读文档、享受掌控系统的用户。

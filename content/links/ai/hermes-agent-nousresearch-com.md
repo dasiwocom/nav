@@ -1,22 +1,24 @@
 ---
+
 name: hermes-agent
 url: https://hermes-agent.nousresearch.com/
 open:
 tags: [AI]
 logo: attachments/logos/hermes-agent-nousresearch-com.webp
-description: hermes-agent是AI 工具与大模型平台，支持代码生成与调试、文档与图片理解等功能，适合写文章、改文案、搭建知识库问答。在hermes-agent官网可查看功能介绍、下载入口与使用说明。hermes-agent是常用的AI 助手。
+description: Hermes Agent 是 Nous Research 的 AI 智能体，可常驻 Telegram、Discord 等平台，具备持久记忆、定时自动化和沙箱任务，支持网页浏览与多模型推理，有桌面客户端和免费额度，适合托管助手的技术用户。
 rss:
 permalink:
+
 ---
 
-## hermes-agent是什么
+## 一个记忆贯穿多个聊天平台
 
-hermes-agent属于AI 工具与大模型平台，主要提供代码生成与调试、文档与图片理解等能力。很多用户用hermes-agent来搭建知识库问答，也可以通过它完成辅助编程。作为常见的AI 助手，hermes-agent在易用性和功能覆盖上各有特点。
+Hermes Agent 可以接入 Telegram、Discord、Slack、WhatsApp、Signal、邮件和命令行等渠道，一个智能体在多个入口保持同一份记忆。它会记住项目背景并自动生成技能，解决过的问题不会在下次会话中从零开始，适合长期陪伴式使用。
 
-## hermes-agent能做什么
+## 定时自动化与子智能体
 
-日常使用中，hermes-agent可以胜任代码生成与调试和文档与图片理解。需要对话问答与文本创作时，hermes-agent也提供了对应入口。无论是搭建知识库问答还是辅助编程，都可以先在官网了解功能再决定是否深入使用。
+用自然语言就能设置定时报告、备份和简报，任务通过网关在后台无人值守运行。遇到复杂工作时，它可以派生隔离的子智能体，每个子任务有独立的对话、终端和脚本环境，把上下文开销隔开，适合研究和数据整理类流水线。
 
-## 如何使用hermes-agent
+## 沙箱隔离与部署方式
 
-打开hermes-agent官网（https://hermes-agent.nousresearch.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择人工智能时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+平台提供本地、Docker、SSH、Singularity 和 Modal 五种沙箱后端，强调容器加固与命名空间隔离。使用上可选 macOS、Windows、Linux 桌面客户端，也能通过终端命令安装或部署到云端；有免费额度，付费档位对应更多模型与算力。

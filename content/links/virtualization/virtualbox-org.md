@@ -1,22 +1,21 @@
 ---
+
 name: VirtualBox
 url: https://www.virtualbox.org/
 open:
 tags: [虚拟化技术]
 logo: attachments/logos/virtualbox-org.webp
-description: VirtualBox是虚拟化软件，支持网络配置、创建与管理虚拟机等功能，适合服务器虚拟化、搭建测试环境。在VirtualBox官网可查看功能介绍、下载入口与使用说明。VirtualBox是常用的虚拟化。
+description: VirtualBox 是 Oracle 推出的跨平台开源虚拟化软件，可在 Windows、macOS、Linux 主机上运行多种客户机系统，支持快照、共享文件夹、虚拟网络和无损导入导出，适合个人用户在桌面电脑上体验多系统或做开发测试。
 rss:
 permalink:
+
 ---
 
-## VirtualBox是什么
+## 桌面上的多系统体验
+VirtualBox 是个人电脑上使用最广泛的虚拟化软件之一，安装简单、界面友好。用户可以在现有系统里再装一个 Windows、Linux 或 macOS 虚拟机，用于软件测试、运行旧程序或体验不同操作系统，而无需改动主机环境。
 
-VirtualBox属于虚拟化软件，主要提供快照与备份、资源分配等能力。很多用户用VirtualBox来服务器虚拟化，也可以通过它完成运行多个系统。作为常见的虚拟化，VirtualBox在易用性和功能覆盖上各有特点。
+## 快照与实用功能
+它支持快照功能，可在关键时刻保存虚拟机状态，出错后一键回滚；共享文件夹和剪贴板共享方便主机与客户机交换数据；虚拟网络还能搭建隔离的测试环境。这些功能让开发和教学场景更便利。
 
-## VirtualBox能做什么
-
-日常使用中，VirtualBox可以胜任快照与备份和资源分配。需要创建与管理虚拟机时，VirtualBox也提供了对应入口。无论是服务器虚拟化还是运行多个系统，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用VirtualBox
-
-打开VirtualBox官网（https://www.virtualbox.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择虚拟机时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+## 免费与扩展包
+VirtualBox 基础版开源免费，满足大多数个人需求。安装 Oracle VM VirtualBox Extension Pack 可扩展 USB 2.0/3.0、虚拟 RDP 和 NVMe 支持。对于轻量级虚拟化需求，它比服务器级方案更易上手。

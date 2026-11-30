@@ -1,22 +1,20 @@
 ---
+
 name: qBittorrent
 url: https://www.qbittorrent.org/
 open:
 tags: [文件下载, 实用资源]
 logo: attachments/logos/qbittorrent-org.webp
-description: qBittorrent是实用工具与资源站点，支持社区交流、软件与素材获取等功能，适合处理日常任务、查找资料。在qBittorrent官网可查看功能介绍、下载入口与使用说明。qBittorrent是常用的实用工具。
+description: qBittorrent 是开源免费的 BT 下载客户端，基于 libtorrent，支持 Windows、macOS、Linux，界面清爽无广告，内置种子搜索、RSS 订阅、IP 过滤与 Web 管理界面，适合注重隐私的下载用户。
 rss:
 permalink:
+
 ---
 
-## qBittorrent是什么
+## 开箱即用的下载管理
 
-qBittorrent属于实用工具与资源站点，主要提供社区交流、在线工具与查询等能力。很多用户用qBittorrent来获取实用资源，也可以通过它完成查找资料。作为常见的实用工具，qBittorrent在易用性和功能覆盖上各有特点。
+qBittorrent 安装后即可用磁力链接或 torrent 文件添加任务，能对单个种子设置下载与上传限速、优先级和文件选择。内置搜索引擎可直接在客户端里找种子，RSS 订阅配合过滤器能自动抓取匹配内容，做追更和镜像同步很省心。
 
-## qBittorrent能做什么
+## 隐私与控制力
 
-日常使用中，qBittorrent可以胜任社区交流和在线工具与查询。需要资料检索时，qBittorrent也提供了对应入口。无论是获取实用资源还是查找资料，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用qBittorrent
-
-打开qBittorrent官网（https://www.qbittorrent.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+作为开源软件，它不像某些下载器夹带广告和推广，也没有强制账号。IP 过滤列表、加密连接和匿名模式可按需开启，远程 Web UI 让你在手机或另一台电脑上管理下载队列。适合家用 NAS、HTPC 以及对流量和隐私有要求的用户。

@@ -1,22 +1,20 @@
 ---
+
 name: rankmath
 url: https://rankmath.com/
 open:
 tags: [网站运营, 实用资源]
 logo: attachments/logos/rankmath-com.webp
-description: rankmath是实用工具与资源站点，支持资料检索、社区交流等功能，适合获取实用资源、查找资料。在rankmath官网可查看功能介绍、下载入口与使用说明。rankmath是常用的实用工具。
+description: Rank Math 是 WordPress 上广受好评的 SEO 插件，以轻巧和免费版功能丰富著称，集成 SEO 评分分析、Schema 结构化数据、站点地图、重定向管理和搜索控制台数据，适合不花大价钱做好站点搜索表现的独立站长。
 rss:
 permalink:
+
 ---
 
-## rankmath是什么
+## 写文章时的实时优化
 
-rankmath属于实用工具与资源站点，主要提供软件与素材获取、社区交流等能力。很多用户用rankmath来获取实用资源，也可以通过它完成处理日常任务。作为常见的实用工具，rankmath在易用性和功能覆盖上各有特点。
+Rank Math 在编辑器侧栏给出实时 SEO 评分，逐项提示关键词密度、标题与描述长度、内链和外链是否到位，照着提示改就能补齐基础优化。它还能一键生成多种 Schema 结构化数据，让文章更容易获得富媒体摘要。
 
-## rankmath能做什么
+## 站点级管理与迁移
 
-日常使用中，rankmath可以胜任软件与素材获取和社区交流。需要在线工具与查询时，rankmath也提供了对应入口。无论是获取实用资源还是处理日常任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用rankmath
-
-打开rankmath官网（https://rankmath.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+插件内置站点地图、404 监控与 301 重定向管理，改链接或换结构时能减少权重流失，还可接入 Google Analytics 与 Search Console 查看关键词表现。免费版已覆盖大多数博客需求，Pro 版才开放多关键词追踪、本地 SEO 等进阶能力。

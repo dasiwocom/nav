@@ -1,22 +1,24 @@
 ---
+
 name: Manjaro
 url: https://manjaro.org/
 open:
 tags: [Linux, 系统软件]
 logo: attachments/logos/manjaro-org.webp
-description: Manjaro是Linux 发行版与操作系统，支持安装与升级、系统镜像下载等功能，适合搭建服务器、日常桌面使用。在Manjaro官网可查看功能介绍、下载入口与使用说明。Manjaro是常用的Linux。
+description: Manjaro 是基于 Arch Linux 的发行版，保留 pacman、AUR 与滚动更新，用图形安装器、预装桌面和内核管理工具降低门槛。它提供 Xfce、KDE、GNOME 等版本及稳定分支，适合想体验 Arch 生态的桌面用户。
 rss:
 permalink:
+
 ---
 
-## Manjaro是什么
+## Arch 的易用封装
 
-Manjaro属于Linux 发行版与操作系统，主要提供社区文档支持、软件包管理等能力。很多用户用Manjaro来学习与实验，也可以通过它完成日常桌面使用。作为常见的Linux，Manjaro在易用性和功能覆盖上各有特点。
+Manjaro 继承 Arch 的滚动更新与 AUR 软件仓库，但提供图形化安装器、开箱即用的桌面环境和驱动配置工具，省去原版 Arch 命令行安装的繁琐。对想用 AUR 又不想手动编译配置的用户，它是最常见的折中选择。
 
-## Manjaro能做什么
+## 稳定分支与内核管理
 
-日常使用中，Manjaro可以胜任社区文档支持和软件包管理。需要系统镜像下载时，Manjaro也提供了对应入口。无论是学习与实验还是日常桌面使用，都可以先在官网了解功能再决定是否深入使用。
+Manjaro 设有稳定、测试、不稳定分支，软件包在 Arch 上游经过一段时间测试才进入稳定版，降低滚动更新翻车概率。自带的 Manjaro Settings Manager 可图形化切换、安装多个内核版本，遇到驱动兼容问题时可快速回退。
 
-## 如何使用Manjaro
+## 版本与硬件支持
 
-打开Manjaro官网（https://manjaro.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+官网提供 Xfce、KDE Plasma、GNOME 等官方版本及社区版本，覆盖不同硬件与审美偏好；ARM 版也在持续维护。与 Arch 相比，Manjaro 更开箱即用，但用户仍应阅读更新说明并谨慎使用 AUR，以保持系统稳定。

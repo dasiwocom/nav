@@ -1,22 +1,24 @@
 ---
+
 name: Kotlin
 url: https://kotlinlang.org/
 open:
 tags: [开发文档]
 logo: attachments/logos/kotlinlang-org.svg
-description: Kotlin是编程语言官方文档，支持版本与兼容性说明、入门教程等功能，适合解决开发问题、查阅语法。在Kotlin官网可查看功能介绍、下载入口与使用说明。Kotlin是常用的编程文档。
+description: Kotlin 官网是 JetBrains 主导的语言门户，提供安装、互动教程、标准库文档及 Android、后端与多平台（KMP）指南。它语法简洁、与 Java 完全互操作，是 Android 首选语言，适合移动端和服务端开发者。
 rss:
 permalink:
+
 ---
 
-## Kotlin是什么
+## 一站式学习路径
 
-Kotlin属于编程语言官方文档，主要提供入门教程、版本与兼容性说明等能力。很多用户用Kotlin来学习新语言，也可以通过它完成查阅语法。作为常见的编程文档，Kotlin在易用性和功能覆盖上各有特点。
+Kotlin 官网将文档按入门、概念、参考、指南分层，并有浏览器内可执行的 Kotlin Playground，边改边看结果。新手可从基础语法读起，直接跳到 Kotlin for Java Developers 对比学习，老手则查协程、泛型与委托属性等专题。
 
-## Kotlin能做什么
+## 多平台开发主线
 
-日常使用中，Kotlin可以胜任入门教程和版本与兼容性说明。需要API 与标准库文档时，Kotlin也提供了对应入口。无论是学习新语言还是查阅语法，都可以先在官网了解功能再决定是否深入使用。
+站点重点介绍 Kotlin Multiplatform：用一套共享业务逻辑代码同时生成 Android、iOS、Web 与桌面应用，UI 仍各平台原生实现。官网还提供 Ktor 后端、Compose Multiplatform 与 SQLDelight 等生态项目链接，展示从移动端到服务端的完整技术栈。
 
-## 如何使用Kotlin
+## 与 Java 生态的关系
 
-打开Kotlin官网（https://kotlinlang.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择开发文档时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Kotlin 运行在 JVM 上，可无缝调用 Java 库、混编现有工程，官网专门说明迁移策略与互操作细节。Google 宣布 Android 开发首选 Kotlin 后，官方教程大量围绕 Android Studio 展开，是移动端转型者最实用的参考。

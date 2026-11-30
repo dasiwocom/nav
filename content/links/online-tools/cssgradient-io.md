@@ -1,22 +1,20 @@
 ---
+
 name: CSS Gradient
 url: https://cssgradient.io/
 open:
 tags: [前端开发, 设计工具]
 logo: attachments/logos/cssgradient-io.svg
-description: CSS Gradient是在线工具，支持文件与图片处理、无需安装软件等功能，适合格式转换、图片处理。在CSS Gradient官网可查看功能介绍、下载入口与使用说明。CSS Gradient是常用的在线工具。
+description: CSS Gradient 把渐变效果可视化调出来再直接复制代码，拖动色标即可调线性或径向渐变的角度与颜色停靠点，还提供现成渐变模板，适合前端与设计师省去手写 CSS 的反复调试。
 rss:
 permalink:
+
 ---
 
-## CSS Gradient是什么
+## 拖动色标调出线性与径向渐变
 
-CSS Gradient属于在线工具，主要提供文件与图片处理、文本与代码工具等能力。很多用户用CSS Gradient来图片处理，也可以通过它完成快速完成小任务。作为常见的在线工具，CSS Gradient在易用性和功能覆盖上各有特点。
+CSS Gradient 用可视化方式编辑渐变：点一下色标新增颜色，拖动改位置，切换线性或径向模式后调角度与重复方式，右侧同步显示对应的 background 代码，调好直接复制，不用反复改数值刷新页面。
 
-## CSS Gradient能做什么
+## 从现成模板到可直接粘贴的 CSS
 
-日常使用中，CSS Gradient可以胜任文件与图片处理和文本与代码工具。需要浏览器内直接处理任务时，CSS Gradient也提供了对应入口。无论是图片处理还是快速完成小任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用CSS Gradient
-
-打开CSS Gradient官网（https://cssgradient.io/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+站点内置大量渐变模板和背景图案，挑一个改改颜色就能用；生成的代码是标准 CSS，可粘贴到项目里也可存成图片，适合前端、设计师以及不想记渐变语法的人快速出效果。

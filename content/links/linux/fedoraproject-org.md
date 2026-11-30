@@ -1,22 +1,24 @@
 ---
+
 name: Fedora
 url: https://fedoraproject.org/
 open:
 tags: [Linux, 系统软件]
 logo: attachments/logos/fedoraproject-org.webp
-description: Fedora是Linux 发行版与操作系统，支持安装与升级、社区文档支持等功能，适合搭建服务器、日常桌面使用。在Fedora官网可查看功能介绍、下载入口与使用说明。Fedora是常用的Linux。
+description: Fedora 是红帽赞助、社区开发的前沿 Linux，以集成新技术著称，率先采用 Wayland、Btrfs、PipeWire 等组件，分 Workstation、Server、IoT 等版本。适合开发者与尝鲜新技术的用户。
 rss:
 permalink:
+
 ---
 
-## Fedora是什么
+## 前沿技术的试验田
 
-Fedora属于Linux 发行版与操作系统，主要提供社区文档支持、系统镜像下载等能力。很多用户用Fedora来日常桌面使用，也可以通过它完成学习与实验。作为常见的Linux，Fedora在易用性和功能覆盖上各有特点。
+Fedora 以创新为核心定位，许多后来进入 RHEL 的技术先在 Fedora 验证：从 SELinux、systemd 到 Wayland、PipeWire、Btrfs 默认文件系统，更新节奏快、版本周期约半年。官网的 Changes 列表详细记录每个版本引入的新特性与决策过程。
 
-## Fedora能做什么
+## 不同版本怎么选
 
-日常使用中，Fedora可以胜任社区文档支持和系统镜像下载。需要安装与升级时，Fedora也提供了对应入口。无论是日常桌面使用还是学习与实验，都可以先在官网了解功能再决定是否深入使用。
+Fedora 提供多个变体：Workstation 面向桌面，预装 GNOME 和开发工具；Server 主打服务器与容器；CoreOS 面向不可变基础设施；还有针对 IoT 与云镜像的版本。用户可按场景选择，不必在自己不用的组件上浪费资源。
 
-## 如何使用Fedora
+## 与 RHEL 的关系
 
-打开Fedora官网（https://fedoraproject.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Fedora 是红帽赞助的社区发行版，与 RHEL 关系密切：Fedora 的创新经过验证后流入 RHEL 与 CentOS Stream，形成 Fedora 探路、RHEL 稳定落地的节奏。开发者常用 Fedora 提前适配即将到来的企业版特性，但需接受较短的支持周期。

@@ -1,22 +1,24 @@
 ---
+
 name: MIT OpenCourseWare
 url: https://ocw.mit.edu/
 open:
 tags: [学习资源]
 logo: attachments/logos/ocw-mit-edu.webp
-description: MIT OpenCourseWare是在线学习平台，支持课程资料下载、学习进度管理等功能，适合自学编程与设计、补充专业知识。在MIT OpenCourseWare官网可查看功能介绍、下载入口与使用说明。MIT OpenCourseWare是常用的在线学习。
+description: MIT OpenCourseWare 是麻省理工学院免费公开的课程资料库，把数千门课程的讲义、作业、考试题与教学视频原样放到网上，无需注册即可自学，但不提供学分与证书，适合想直接接触顶尖理工科原始教学材料的学习者和教师备课参考。
 rss:
 permalink:
+
 ---
 
-## MIT OpenCourseWare是什么
+## 原汁原味的课程资料
 
-MIT OpenCourseWare属于在线学习平台，主要提供课程资料下载、视频课程等能力。很多用户用MIT OpenCourseWare来补充专业知识，也可以通过它完成自学编程与设计。作为常见的在线学习，MIT OpenCourseWare在易用性和功能覆盖上各有特点。
+OCW 把 MIT 课程的教学大纲、讲义、作业、考试题及答案、视频公开上网，内容基本保持原样，不需要注册账号。想看看顶尖理工科课堂到底怎么教、作业难度如何，这里提供的材料比二手总结更接近一手信息。
 
-## MIT OpenCourseWare能做什么
+## 没有证书的自学方式
 
-日常使用中，MIT OpenCourseWare可以胜任课程资料下载和视频课程。需要专项学习与练习时，MIT OpenCourseWare也提供了对应入口。无论是补充专业知识还是自学编程与设计，都可以先在官网了解功能再决定是否深入使用。
+平台不提供学分、认证和老师答疑，学习全靠自觉。这既是缺点也是优点：你可以按自己的节奏挑章节学，不必被开课时间约束。建议配合教材或习题答案使用，遇到不懂的概念再回头查讲义。
 
-## 如何使用MIT OpenCourseWare
+## 数理与计算机方向的宝藏
 
-打开MIT OpenCourseWare官网（https://ocw.mit.edu/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择网课平台时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+数学、物理、计算机和工程类课程是 OCW 的强项，不少经典课程被自学者当作标准教材。英语阅读能力是主要门槛，可以先从带中文字幕的视频或国内翻译资源辅助入门，再逐步过渡到直接读英文讲义。

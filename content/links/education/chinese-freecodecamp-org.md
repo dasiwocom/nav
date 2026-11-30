@@ -1,22 +1,24 @@
 ---
+
 name: freeCodeCamp 中文
 url: https://chinese.freecodecamp.org/
 open:
 tags: [学习资源]
 logo: attachments/logos/chinese-freecodecamp-org.webp
-description: freeCodeCamp 中文是在线学习平台，支持课程资料下载、视频课程等功能，适合自学编程与设计、补充专业知识。在freeCodeCamp 中文官网可查看功能介绍、下载入口与使用说明。freeCodeCamp 中文是常用的在线学习。
+description: freeCodeCamp 中文是非营利编程学习平台的中文版，提供免费的交互式编程课程与认证路径，涵盖响应式网页设计、JavaScript、前后端开发与机器学习等方向，通过做项目通关，适合零基础转行程序员和想系统补基础的开发者。
 rss:
 permalink:
+
 ---
 
-## freeCodeCamp 中文是什么
+## 用项目通关代替看视频
 
-freeCodeCamp 中文属于在线学习平台，主要提供学习进度管理、课程资料下载等能力。很多用户用freeCodeCamp 中文来备考进修，也可以通过它完成自学编程与设计。作为常见的在线学习，freeCodeCamp 中文在易用性和功能覆盖上各有特点。
+freeCodeCamp 的学习方式是在浏览器里写代码、跑测试，完成一个个小项目后自动进入下一关。这种边做边学的方式对零基础很友好，因为它逼着你把语法真正用起来，而不是停留在看懂代码的阶段。
 
-## freeCodeCamp 中文能做什么
+## 认证路径与知识覆盖
 
-日常使用中，freeCodeCamp 中文可以胜任学习进度管理和课程资料下载。需要视频课程时，freeCodeCamp 中文也提供了对应入口。无论是备考进修还是自学编程与设计，都可以先在官网了解功能再决定是否深入使用。
+平台提供响应式网页设计、JavaScript 算法、前端库、数据可视化、后端与机器学习等认证路径，顺序安排循序渐进。想转行前端的人可以按路径一路做下来，已有基础的开发者也能挑薄弱章节定向补练。
 
-## 如何使用freeCodeCamp 中文
+## 中文版与免费属性
 
-打开freeCodeCamp 中文官网（https://chinese.freecodecamp.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择网课平台时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+作为非营利项目，课程完全免费且没有广告，中文版降低了英文门槛，内容与原站保持同步。学习时建议别急着跳关，把每个项目的代码自己敲一遍；遇到卡点可以查文档和社区讨论，这本身就是开发者必备的能力。

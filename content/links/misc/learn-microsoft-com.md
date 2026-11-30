@@ -1,22 +1,20 @@
 ---
+
 name: Microsoft PowerToys
 url: https://learn.microsoft.com/windows/powertoys/
 open:
 tags: [系统工具, 实用资源]
 logo: attachments/logos/learn-microsoft-com.webp
-description: Microsoft PowerToys是实用工具与资源站点，支持软件与素材获取、在线工具与查询等功能，适合处理日常任务、获取实用资源。在Microsoft PowerToys官网可查看功能介绍、下载入口与使用说明。Microsoft PowerToys是常用的实用工具。
+description: Microsoft PowerToys 是微软官方的 Windows 效率工具集，包含 FancyZones 窗口分屏、PowerRename 批量重命名、颜色拾取器、键盘管理器等组件，免费开源，适合想提升操作效率的进阶用户。
 rss:
 permalink:
+
 ---
 
-## Microsoft PowerToys是什么
+## 窗口管理与批量操作
 
-Microsoft PowerToys属于实用工具与资源站点，主要提供资料检索、社区交流等能力。很多用户用Microsoft PowerToys来处理日常任务，也可以通过它完成查找资料。作为常见的实用工具，Microsoft PowerToys在易用性和功能覆盖上各有特点。
+FancyZones 可以把屏幕划成自定义布局，拖拽窗口到区域即可规整排列，多显示器办公时比系统自带分屏更灵活。PowerRename 支持按规则批量重命名文件，能搜索替换、加序号并预览结果，整理照片或资料时省时。资源管理器还增加了 Markdown、SVG 等格式的预览窗格。
 
-## Microsoft PowerToys能做什么
+## 小工具与安装方式
 
-日常使用中，Microsoft PowerToys可以胜任资料检索和社区交流。需要在线工具与查询时，Microsoft PowerToys也提供了对应入口。无论是处理日常任务还是查找资料，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Microsoft PowerToys
-
-打开Microsoft PowerToys官网（https://learn.microsoft.com/windows/powertoys/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+颜色拾取器可把屏幕上任意位置的颜色复制成 HEX 或 RGB 值，做设计或写前端样式时常用；键盘管理器能重映射按键和创建快捷组合；Awake 可临时阻止休眠。各组件可在设置里单独开关。PowerToys 通过 Microsoft Store 或 GitHub 发布，免费开源，适合愿意折腾系统细节的用户。

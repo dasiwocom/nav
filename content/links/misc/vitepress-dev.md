@@ -1,22 +1,20 @@
 ---
+
 name: vitepress
 url: https://vitepress.dev/
 open:
 tags: [静态建站, 实用资源]
 logo: attachments/logos/vitepress-dev.svg
-description: vitepress是实用工具与资源站点，支持资料检索、软件与素材获取等功能，适合处理日常任务、查找资料。在vitepress官网可查看功能介绍、下载入口与使用说明。vitepress是常用的实用工具。
+description: VitePress 是 Vue 团队推出的静态站点生成器，作为 VuePress 的现代继任者，基于 Vite 构建，兼顾 Markdown 写作与在文档中直接使用 Vue 组件，默认主题清爽且构建极快，适合用 Vue 技术栈写文档的人。
 rss:
 permalink:
+
 ---
 
-## vitepress是什么
+## 写作与组件的融合
 
-vitepress属于实用工具与资源站点，主要提供软件与素材获取、在线工具与查询等能力。很多用户用vitepress来查找资料，也可以通过它完成处理日常任务。作为常见的实用工具，vitepress在易用性和功能覆盖上各有特点。
+VitePress 让作者在 Markdown 中直接嵌入 Vue 组件，做交互式文档、演示组件时很方便。它支持 Markdown 扩展、代码高亮、自定义容器和多语言，默认主题就带侧边栏、搜索和暗色模式，开箱即可获得规整的文档站外观。
 
-## vitepress能做什么
+## 构建性能与部署
 
-日常使用中，vitepress可以胜任软件与素材获取和在线工具与查询。需要社区交流时，vitepress也提供了对应入口。无论是查找资料还是处理日常任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用vitepress
-
-打开vitepress官网（https://vitepress.dev/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+底层依托 Vite，开发时热更新迅速，构建静态产物体积小，部署到 GitHub Pages、Netlify 等平台都很简单。配置集中在单一文件，主题和布局可通过自定义组件扩展。若团队已经熟悉 Vue，用 VitePress 写项目文档或组件库站点的上手成本很低。

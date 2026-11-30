@@ -1,22 +1,24 @@
 ---
+
 name: MariaDB
 url: https://mariadb.org/
 open:
 tags: [数据管理]
 logo: attachments/logos/mariadb-org.webp
-description: MariaDB是数据库与数据管理工具，支持跨平台连接、导入导出与备份等功能，适合管理线上数据库、搭建应用数据层。在MariaDB官网可查看功能介绍、下载入口与使用说明。MariaDB是常用的数据库。
+description: MariaDB 是 MySQL 的开源分支，由 MySQL 原作者主导，保持与 MySQL 良好的兼容性，采用 GPL 许可，提供 InnoDB 与 Aria 存储引擎、复制与 Galera 集群，并被众多 Linux 发行版默认集成，适合寻求自由、稳定关系数据库的网站与企业。
 rss:
 permalink:
+
 ---
 
-## MariaDB是什么
+## 从 MySQL 分叉而来
 
-MariaDB属于数据库与数据管理工具，主要提供导入导出与备份、可视化管理界面等能力。很多用户用MariaDB来搭建应用数据层，也可以通过它完成管理线上数据库。作为常见的数据库，MariaDB在易用性和功能覆盖上各有特点。
+MariaDB 由 MySQL 创始人 Michael 「Monty」 Widenius 发起，目的是在 MySQL 被商业公司掌控后保留一个真正开源的关系数据库。它尽量保持与 MySQL 的协议和语法兼容，许多应用只需更换连接驱动即可平滑迁移。项目由基金会治理，发展路线不受单一厂商左右，社区贡献活跃。
 
-## MariaDB能做什么
+## 存储引擎与集群能力
 
-日常使用中，MariaDB可以胜任导入导出与备份和可视化管理界面。需要跨平台连接时，MariaDB也提供了对应入口。无论是搭建应用数据层还是管理线上数据库，都可以先在官网了解功能再决定是否深入使用。
+MariaDB 默认使用 InnoDB 事务引擎，并提供 Aria、MyISAM 等可选引擎以适应不同负载。复制方面支持主从复制和基于 Galera 的多主同步集群，可对写入做高可用；线程池和查询优化器也让并发场景下的表现更稳定可靠。
 
-## 如何使用MariaDB
+## 发行版生态与使用场景
 
-打开MariaDB官网（https://mariadb.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择数据库管理时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+作为自由软件，MariaDB 被 Red Hat、Debian、Ubuntu 等主流 Linux 发行版作为默认 MySQL 替代纳入仓库，安装升级非常方便。对于搭建网站后台、内容管理系统或需要可靠 SQL 数据库又希望规避商业授权的团队，它是成熟稳妥的选择。

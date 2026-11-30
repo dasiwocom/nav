@@ -1,22 +1,24 @@
 ---
+
 name: Unreal Engine
 url: https://www.unrealengine.com/
 open:
 tags: [游戏开发]
 logo: attachments/logos/unrealengine-com.webp
-description: Unreal Engine是游戏引擎与开发工具，支持跨平台打包、物理与渲染等功能，适合开发原型、制作 2D/3D 游戏。在Unreal Engine官网可查看功能介绍、下载入口与使用说明。Unreal Engine是常用的游戏引擎。
+description: Unreal Engine 是 Epic 推出的高端 3D 游戏引擎，以照片级画质、Nanite 虚拟几何与 Lumen 全局光照闻名，蓝图可视化编程让非程序员也能搭逻辑，引擎免费使用、按营收分成，适合追求写实画质的大中型 3D 项目。
 rss:
 permalink:
+
 ---
 
-## Unreal Engine是什么
+## 画质标杆：Nanite 与 Lumen
 
-Unreal Engine属于游戏引擎与开发工具，主要提供物理与渲染、跨平台打包等能力。很多用户用Unreal Engine来制作 2D/3D 游戏，也可以通过它完成开发原型。作为常见的游戏引擎，Unreal Engine在易用性和功能覆盖上各有特点。
+Unreal Engine 的画质处于行业顶尖：Nanite 虚拟几何可导入影视级高模而不明显掉帧，Lumen 提供实时全局光照与反射，配合虚拟阴影贴图能做出接近写实的画面，适合 3A 大作、建筑可视化和对画面要求高的项目。
 
-## Unreal Engine能做什么
+## 蓝图可视化编程
 
-日常使用中，Unreal Engine可以胜任物理与渲染和跨平台打包。需要文档与示例项目时，Unreal Engine也提供了对应入口。无论是制作 2D/3D 游戏还是开发原型，都可以先在官网了解功能再决定是否深入使用。
+蓝图 Blueprint 是 Unreal 的可视化脚本系统，用连线节点代替写代码就能搭游戏逻辑，策划与美术也能参与，降低编程门槛。同时它保留 C++ 接口供程序深度扩展，兼顾易用性与性能，适合大型团队协作。
 
-## 如何使用Unreal Engine
+## 免费使用与营收分成模式
 
-打开Unreal Engine官网（https://www.unrealengine.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择游戏开发时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Unreal Engine 免费提供下载使用，按产品营收超过一定门槛后收取分成，且对早期收入有减免，相比传统授权对中小团队更友好。它还提供 Quixel 素材库与 Marketplace，适合追求高保真 3D 效果又担心前期成本的团队。

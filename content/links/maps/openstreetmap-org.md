@@ -1,22 +1,24 @@
 ---
+
 name: OpenStreetMap
 url: https://www.openstreetmap.org/
 open:
 tags: [日常工具, 地理信息]
 logo: attachments/logos/openstreetmap-org.svg
-description: OpenStreetMap是在线地图服务，支持路线规划、实时交通等功能，适合查找地点、出行导航。在OpenStreetMap官网可查看功能介绍、下载入口与使用说明。OpenStreetMap是常用的地图。
+description: OpenStreetMap 是全球众包协作的免费开源地图，由志愿者像维基百科一样共同绘制和维护，数据以开放协议发布、可自由下载与商用，覆盖全球且更新灵活，适合开发者、研究者及需要自由使用地图数据的项目。
 rss:
 permalink:
+
 ---
 
-## OpenStreetMap是什么
+## 众包绘制的全球地图
 
-OpenStreetMap属于在线地图服务，主要提供地点搜索、路线规划等能力。很多用户用OpenStreetMap来出行导航，也可以通过它完成规划行程。作为常见的地图，OpenStreetMap在易用性和功能覆盖上各有特点。
+OpenStreetMap 由全球志愿者众包绘制，任何人都能编辑道路、建筑、店铺等地图要素，数据持续由社区维护。它像地图界的维基百科，在很多商业地图覆盖薄弱的地区反而信息更全，适合关注全球地图的人。
 
-## OpenStreetMap能做什么
+## 开放数据，自由使用
 
-日常使用中，OpenStreetMap可以胜任地点搜索和路线规划。需要周边信息查询时，OpenStreetMap也提供了对应入口。无论是出行导航还是规划行程，都可以先在官网了解功能再决定是否深入使用。
+OSM 的数据以开放数据库许可 ODbL 发布，可自由下载、修改和用于商业项目，衍生出大量导航、GIS 分析和数据可视化应用。开发者可通过 Overpass API 查询要素、导出特定区域数据，适合做地图相关的二次开发。
 
-## 如何使用OpenStreetMap
+## 与商业地图的差异
 
-打开OpenStreetMap官网（https://www.openstreetmap.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线地图时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+与高德、百度等商业地图相比，OSM 的强项是开放与可定制而非精致的本地生活服务；在导航体验、POI 丰富度上可能不如国内商业地图。它更适合作为数据底座、研究素材或开发项目，而不是日常打车找店。

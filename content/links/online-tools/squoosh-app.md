@@ -1,22 +1,20 @@
 ---
+
 name: Squoosh
 url: https://squoosh.app/
 open:
 tags: [图片处理, 浏览器工具]
 logo: attachments/logos/squoosh-app.webp
-description: Squoosh是在线工具，支持浏览器内直接处理任务、文件与图片处理等功能，适合图片处理、格式转换。在Squoosh官网可查看功能介绍、下载入口与使用说明。Squoosh是常用的在线工具。
+description: Squoosh 是谷歌 Chrome 团队出品的图片压缩工具，借助 WebAssembly 在浏览器本地编码，可切换 MozJPEG、AVIF、WebP 等多种格式并拖动滑块前后对比画质与体积，图片不上传，适合前端优化素材。
 rss:
 permalink:
+
 ---
 
-## Squoosh是什么
+## 本地编码的多种现代图像格式
 
-Squoosh属于在线工具，主要提供文件与图片处理、浏览器内直接处理任务等能力。很多用户用Squoosh来格式转换，也可以通过它完成快速完成小任务。作为常见的在线工具，Squoosh在易用性和功能覆盖上各有特点。
+Squoosh 是谷歌 Chrome 团队做的压缩工具，靠 WebAssembly 在浏览器本地编码，可选 MozJPEG、OxiPNG、WebP、AVIF 等多种编码器，还能缩放尺寸、减少颜色数，图片不上传，适合前端优化网站素材。
 
-## Squoosh能做什么
+## 拖动滑块直观对比压缩前后
 
-日常使用中，Squoosh可以胜任文件与图片处理和浏览器内直接处理任务。需要无需安装软件时，Squoosh也提供了对应入口。无论是格式转换还是快速完成小任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Squoosh
-
-打开Squoosh官网（https://squoosh.app/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+它把原图和处理后的图并排放置，中间滑块一拖就能看出画质损失值不值，文件大小实时显示；和 TinyPNG 的固定有损压缩相比，它让你自己掌控编码参数，适合追求体积与画质平衡的开发者和设计师。

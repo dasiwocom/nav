@@ -1,22 +1,20 @@
 ---
+
 name: clouddrive
 url: https://www.clouddrive2.com/
 open:
 tags: [文件分享]
 logo: attachments/logos/clouddrive2-com.webp
-description: clouddrive是网盘与文件存储服务，支持多设备访问、链接分享与权限控制等功能，适合备份重要文件、跨设备取用资料。在clouddrive官网可查看功能介绍、下载入口与使用说明。clouddrive是常用的网盘。
+description: CloudDrive2 是跨平台网盘聚合与挂载工具，把阿里云盘、百度网盘、115、Google Drive、OneDrive 统一到一个界面，并可挂载为本地磁盘读写。内置 WebDAV、API、加密目录和跨云直传，另有影音媒体库与多端播放。
 rss:
 permalink:
+
 ---
 
-## clouddrive是什么
+## 把多个网盘变成一个本地磁盘
 
-clouddrive属于网盘与文件存储服务，主要提供链接分享与权限控制、多设备访问等能力。很多用户用clouddrive来分享大文件，也可以通过它完成备份重要文件。作为常见的网盘，clouddrive在易用性和功能覆盖上各有特点。
+CloudDrive2 的核心是把阿里云盘、百度网盘、115、Google Drive、OneDrive 等不同来源聚合起来，并挂载为本地驱动器。挂载后可像操作本地文件一样直接打开、编辑和随机写入，不必先把整个文件下载下来。跨云复制走服务端直传，省去下载再上传的流量和时间。
 
-## clouddrive能做什么
+## 媒体库与进阶玩法
 
-日常使用中，clouddrive可以胜任链接分享与权限控制和多设备访问。需要文件上传与同步时，clouddrive也提供了对应入口。无论是分享大文件还是备份重要文件，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用clouddrive
-
-打开clouddrive官网（https://www.clouddrive2.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择云盘时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+它内置 WebDAV 服务和 API，可把聚合后的存储交给 Emby、Jellyfin 或兼容 WebDAV 的播放器；加密目录用 AES 保护文件名、chacha20 保护内容。Core 运行在 NAS、Docker 或服务器上，App 覆盖手机、电视等屏幕，高级播放功能需相应套餐。

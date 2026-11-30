@@ -1,22 +1,20 @@
 ---
+
 name: Wolfram Alpha
 url: https://www.wolframalpha.com/
 open:
 tags: [日常工具, 浏览器工具]
 logo: attachments/logos/wolframalpha-com.webp
-description: Wolfram Alpha是在线工具，支持无需安装软件、文本与代码工具等功能，适合图片处理、快速完成小任务。在Wolfram Alpha官网可查看功能介绍、下载入口与使用说明。Wolfram Alpha是常用的在线工具。
+description: Wolfram Alpha 是计算型知识引擎，不是网页搜索而是直接算出答案：从解方程、求导积分到单位换算、元素属性和统计数据都能给出结果，付费版还提供分步解题，适合学生、研究人员和教师。
 rss:
 permalink:
+
 ---
 
-## Wolfram Alpha是什么
+## 输入问题直接得到计算结果
 
-Wolfram Alpha属于在线工具，主要提供文本与代码工具、浏览器内直接处理任务等能力。很多用户用Wolfram Alpha来格式转换，也可以通过它完成快速完成小任务。作为常见的在线工具，Wolfram Alpha在易用性和功能覆盖上各有特点。
+Wolfram Alpha 不是搜索引擎，而是计算型知识引擎：解方程、求导积分、单位换算、查元素周期表和统计数据时，它直接算出答案并给出推导，而不是列一堆网页链接，适合理科学习和快速求证。
 
-## Wolfram Alpha能做什么
+## 分步解题与专业数据
 
-日常使用中，Wolfram Alpha可以胜任文本与代码工具和浏览器内直接处理任务。需要无需安装软件时，Wolfram Alpha也提供了对应入口。无论是格式转换还是快速完成小任务，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Wolfram Alpha
-
-打开Wolfram Alpha官网（https://www.wolframalpha.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+付费的 Pro 版能展开逐步解题过程，对学生理解推导很有帮助；它还提供 API 和 Wolfram 语言支撑的专业数据，适合教师、研究人员以及需要可信计算结果的人。

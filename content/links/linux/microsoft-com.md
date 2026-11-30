@@ -1,22 +1,24 @@
 ---
+
 name: 微软 Windows
 url: https://www.microsoft.com/
 open:
 tags: [系统软件]
 logo: attachments/logos/microsoft-com.webp
-description: 微软 Windows是Linux 发行版与操作系统，支持软件包管理、社区文档支持等功能，适合搭建服务器、学习与实验。在微软 Windows官网可查看功能介绍、下载入口与使用说明。微软 Windows是常用的Linux。
+description: 微软 Windows 是全球使用最广泛的桌面操作系统，以图形界面、广泛的软硬件兼容性和 Office 等生产力生态著称，提供家庭版、专业版及云端 Windows 365。它适合办公、游戏与专业软件场景，是个人电脑和企业桌面的主流选择。
 rss:
 permalink:
+
 ---
 
-## 微软 Windows是什么
+## 生态是最大优势
 
-微软 Windows属于Linux 发行版与操作系统，主要提供社区文档支持、软件包管理等能力。很多用户用微软 Windows来学习与实验，也可以通过它完成日常桌面使用。作为常见的Linux，微软 Windows在易用性和功能覆盖上各有特点。
+Windows 的护城河在于兼容：从办公软件、工业程序到主流游戏，大量应用只提供 Windows 版本或对其优化最好。硬件驱动、外设支持与 Active Directory 等企业管理体系成熟，使企业部署与终端管理相对省心。
 
-## 微软 Windows能做什么
+## 版本形态的选择
 
-日常使用中，微软 Windows可以胜任社区文档支持和软件包管理。需要安装与升级时，微软 Windows也提供了对应入口。无论是学习与实验还是日常桌面使用，都可以先在官网了解功能再决定是否深入使用。
+微软官网区分家庭版、专业版、企业版与教育版：家庭版面向普通用户，专业版加入 BitLocker、Hyper-V、远程桌面与域加入等能力。Windows 365 把桌面搬到云端，可按月订阅，适合需要灵活办公与集中管理的组织。
 
-## 如何使用微软 Windows
+## 与其他系统的取舍
 
-打开微软 Windows官网（https://www.microsoft.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Windows 在易用性、游戏和专业软件上占优，但在定制化、资源占用与开源自由度上不如 Linux；开发者常通过 WSL、WSL2 在 Windows 内运行 Linux 工具链。微软官网也提供升级助手、ISO 下载与安全更新信息，方便用户维护系统。

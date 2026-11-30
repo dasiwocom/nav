@@ -1,22 +1,20 @@
 ---
+
 name: Google Scholar
 url: https://scholar.google.com/
 open:
 tags: [学术资源, 实用资源]
 logo: attachments/logos/scholar-google-com.webp
-description: Google Scholar是实用工具与资源站点，支持资料检索、社区交流等功能，适合处理日常任务、获取实用资源。在Google Scholar官网可查看功能介绍、下载入口与使用说明。Google Scholar是常用的实用工具。
+description: Google Scholar 是谷歌推出的学术文献检索工具，可搜索论文、书籍、报告与专利，并按被引次数排序，提供相关文章、引用提醒和全文链接，还能导出引用格式与建立学者档案，适合科研人员和学生找文献、追踪研究方向。
 rss:
 permalink:
+
 ---
 
-## Google Scholar是什么
+## 检索与引用追踪
 
-Google Scholar属于实用工具与资源站点，主要提供资料检索、软件与素材获取等能力。很多用户用Google Scholar来处理日常任务，也可以通过它完成获取实用资源。作为常见的实用工具，Google Scholar在易用性和功能覆盖上各有特点。
+Google Scholar 覆盖跨学科的海量学术资源，搜索结果直接显示被引次数，点开 Cited by 就能顺着引用链找到后续研究，反向追溯也方便。右侧的相关文章与警告功能会提示同一成果的会议版、期刊版或撤稿信息，减少引错版本的概率。
 
-## Google Scholar能做什么
+## 学者档案与告警
 
-日常使用中，Google Scholar可以胜任资料检索和软件与素材获取。需要在线工具与查询时，Google Scholar也提供了对应入口。无论是处理日常任务还是获取实用资源，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Google Scholar
-
-打开Google Scholar官网（https://scholar.google.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+用户可以创建个人学术档案，汇总自己的论文、引用指标与合作者，方便同行了解研究成果。设置邮件告警后，新论文或引用自己工作的文章会自动推送，适合长期跟踪某个课题。部分全文需通过学校或机构订阅访问，精确引用格式建议核对原文。

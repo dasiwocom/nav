@@ -1,22 +1,24 @@
 ---
+
 name: openSUSE
 url: https://www.opensuse.org/
 open:
 tags: [Linux, 系统软件]
 logo: attachments/logos/opensuse-org.svg
-description: openSUSE是Linux 发行版与操作系统，支持社区文档支持、软件包管理等功能，适合日常桌面使用、学习与实验。在openSUSE官网可查看功能介绍、下载入口与使用说明。openSUSE是常用的Linux。
+description: openSUSE 是 SUSE 支持的社区 Linux，以 Leap 稳定版与 Tumbleweed 滚动版并行、YaST 配置工具和 openQA 自动化测试著称。它提供 KDE 与 GNOME 版本，适合重视管理、偏好严谨工程的用户。
 rss:
 permalink:
+
 ---
 
-## openSUSE是什么
+## Leap 与 Tumbleweed 两条线
 
-openSUSE属于Linux 发行版与操作系统，主要提供系统镜像下载、社区文档支持等能力。很多用户用openSUSE来搭建服务器，也可以通过它完成日常桌面使用。作为常见的Linux，openSUSE在易用性和功能覆盖上各有特点。
+openSUSE 分为 Leap 与 Tumbleweed：Leap 按固定版本发布、强调稳定与企业级兼容；Tumbleweed 是滚动发行版，软件包更新快。二者共享 openSUSE 的基础设施与工具链，用户可按求稳或追新选择，官网清晰说明两者的定位差异。
 
-## openSUSE能做什么
+## YaST 与 openQA
 
-日常使用中，openSUSE可以胜任系统镜像下载和社区文档支持。需要软件包管理时，openSUSE也提供了对应入口。无论是搭建服务器还是日常桌面使用，都可以先在官网了解功能再决定是否深入使用。
+YaST 是 openSUSE 的标志性安装与配置工具，可用图形或文本界面完成分区、软件、网络、用户与服务管理，功能覆盖远超一般发行版的安装器。openQA 则是自动化测试框架，每个版本发布前会在大量虚拟环境中验证，质量口碑良好。
 
-## 如何使用openSUSE
+## 与 SUSE 企业版的关系
 
-打开openSUSE官网（https://www.opensuse.org/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+openSUSE 是社区项目，与商业的 SUSE Linux Enterprise（SLE）共享技术基础，很多创新先在 openSUSE 验证再进入企业版。官网提供镜像、文档、Wiki 与社区活动入口；想学习专业 Linux 系统管理，openSUSE 的文档和工具是很好的练手材料。

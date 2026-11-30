@@ -1,22 +1,20 @@
 ---
+
 name: Stirling PDF
 url: https://www.stirlingpdf.com/
 open:
 tags: [PDF, 浏览器工具]
 logo: attachments/logos/stirlingpdf-com.webp
-description: Stirling PDF是在线工具，支持文本与代码工具、无需安装软件等功能，适合快速完成小任务、格式转换。在Stirling PDF官网可查看功能介绍、下载入口与使用说明。Stirling PDF是常用的在线工具。
+description: Stirling PDF 是可自托管的开源 PDF 工具箱，提供三十多种功能，合并、拆分、旋转、OCR、加水印、签名和涂黑一应俱全，全程本地处理且无广告追踪，适合重视隐私的企业和愿意搭建私有服务的用户。
 rss:
 permalink:
+
 ---
 
-## Stirling PDF是什么
+## 自托管带来的隐私与可控
 
-Stirling PDF属于在线工具，主要提供文件与图片处理、浏览器内直接处理任务等能力。很多用户用Stirling PDF来快速完成小任务，也可以通过它完成图片处理。作为常见的在线工具，Stirling PDF在易用性和功能覆盖上各有特点。
+Stirling PDF 是开源的 PDF 工具箱，可以自己用 Docker 部署在内网，三十多种操作全在本地完成，没有广告也不做行为追踪；处理合同、身份证等敏感文件时，不必担心上传到第三方服务器。
 
-## Stirling PDF能做什么
+## 三十多种工具的广度
 
-日常使用中，Stirling PDF可以胜任文件与图片处理和浏览器内直接处理任务。需要文本与代码工具时，Stirling PDF也提供了对应入口。无论是快速完成小任务还是图片处理，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Stirling PDF
-
-打开Stirling PDF官网（https://www.stirlingpdf.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择浏览器工具时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+它覆盖合并、拆分、旋转、压缩、格式转换、OCR、加水印、电子签名和涂黑敏感内容等常见需求，功能数量超过多数在线 PDF 站；适合有私有化部署能力、又希望一套工具覆盖所有 PDF 场景的团队。

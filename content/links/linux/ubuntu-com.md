@@ -1,22 +1,24 @@
 ---
+
 name: Ubuntu
 url: https://ubuntu.com/
 open: new-tab
 tags: [Linux, 桌面, 服务器]
 logo: attachments/logos/ubuntu-com.webp
-description: Ubuntu是Linux 发行版与操作系统，支持软件包管理、系统镜像下载等功能，适合日常桌面使用、搭建服务器。在Ubuntu官网可查看功能介绍、下载入口与使用说明。Ubuntu是常用的Linux。
+description: Ubuntu 是 Canonical 主导的 Debian 系 Linux，以易用性、丰富软件生态和每两年一次的 LTS 长期支持著称，覆盖桌面、服务器、云与物联网。它预装友好桌面并提供庞大社区支持，适合新手、开发者与企业部署。
 rss:
 permalink:
+
 ---
 
-## Ubuntu是什么
+## LTS 是部署的关键
 
-Ubuntu属于Linux 发行版与操作系统，主要提供系统镜像下载、社区文档支持等能力。很多用户用Ubuntu来日常桌面使用，也可以通过它完成学习与实验。作为常见的Linux，Ubuntu在易用性和功能覆盖上各有特点。
+Ubuntu 每两年发布一个 LTS（长期支持）版本，桌面与服务器均可获得五年安全更新，Canonical 还提供可选的扩展安全维护。生产环境通常选 LTS 而非短期版本，官网清晰标注各版本支持状态，方便规划升级节奏。
 
-## Ubuntu能做什么
+## 桌面开箱即用
 
-日常使用中，Ubuntu可以胜任系统镜像下载和社区文档支持。需要安装与升级时，Ubuntu也提供了对应入口。无论是日常桌面使用还是学习与实验，都可以先在官网了解功能再决定是否深入使用。
+Ubuntu 桌面版默认使用 GNOME，预装 LibreOffice、Firefox 等常用软件，配合 Ubuntu Software 商店可一键安装大量应用；对闭源驱动、Wi-Fi 与显卡支持较好，新手安装成功率很高。官方中文社区与问答平台也提供本地化帮助。
 
-## 如何使用Ubuntu
+## 云与容器生态
 
-打开Ubuntu官网（https://ubuntu.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择操作系统时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+Ubuntu 是云服务器和容器镜像中的主流选择，AWS、Azure 等平台均提供官方镜像，配合 Snap、LXD、MAAS 等 Canonical 工具可做批量部署与运维。对开发者而言，从 WSL、桌面到云上生产环境使用同一系统，能减少环境差异带来的问题。

@@ -1,22 +1,20 @@
 ---
+
 name: Postman
 url: https://www.postman.com/
 open:
 tags: [接口调试, 实用资源]
 logo: attachments/logos/postman-com.webp
-description: Postman是实用工具与资源站点，支持资料检索、社区交流等功能，适合处理日常任务、查找资料。在Postman官网可查看功能介绍、下载入口与使用说明。Postman是常用的实用工具。
+description: Postman 是主流 API 协作平台，核心是强大的 HTTP 客户端，支持 REST、GraphQL、gRPC 与 WebSocket 请求调试，并集成环境变量、测试脚本、Mock 服务与文档生成，适合前后端开发者和测试工程师联调接口。
 rss:
 permalink:
+
 ---
 
-## Postman是什么
+## 从单条请求到完整测试
 
-Postman属于实用工具与资源站点，主要提供软件与素材获取、资料检索等能力。很多用户用Postman来查找资料，也可以通过它完成获取实用资源。作为常见的实用工具，Postman在易用性和功能覆盖上各有特点。
+在 Postman 里可以将接口存成集合，用变量切换开发、测试、生产环境，方便复用。Pre-request Script 与 Tests 支持用 JavaScript 写断言和前置逻辑，配合 Collection Runner 或 Newman 可批量跑回归测试，把接口验证纳入 CI。
 
-## Postman能做什么
+## 协作与文档能力
 
-日常使用中，Postman可以胜任软件与素材获取和资料检索。需要社区交流时，Postman也提供了对应入口。无论是查找资料还是获取实用资源，都可以先在官网了解功能再决定是否深入使用。
-
-## 如何使用Postman
-
-打开Postman官网（https://www.postman.com/）即可开始。首次使用建议先看功能介绍或入门说明，熟悉主要入口后再按自己的需求操作。选择在线资源时，可以结合自己的使用场景、平台支持和数据安全要求来判断。
+团队工作区让接口定义、示例响应和变更评论集中管理，避免接口文档散落在聊天记录里。Postman 能根据集合自动生成可交互 API 文档，也可用 Mock 服务在后端未就绪时返回模拟数据。免费版足够个人日常调试，企业级功能才需要订阅。
