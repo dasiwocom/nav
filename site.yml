@@ -30,6 +30,8 @@ categories:
     name: 编程语言
   - id: editors
     name: 代码编辑器
+  - id: learning
+    name: 编程学习
   - id: wallpapers
     name: 壁纸
   - id: maps
@@ -40,6 +42,8 @@ categories:
     name: 新闻资讯
   - id: music
     name: 音乐
+  - id: fun
+    name: 趣味网站
   - id: messaging
     name: 即时通讯
   - id: app-stores
