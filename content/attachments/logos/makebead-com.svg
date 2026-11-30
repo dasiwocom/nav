@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Pixel shadow (2px offset) -->
+  <rect x="4" y="4" width="28" height="28" fill="#3D2C2E" opacity="0.15"/>
+
+  <!-- Pegboard frame -->
+  <rect width="28" height="28" fill="#3D2C2E"/>
+
+  <!-- Center peg dot -->
+  <rect x="13" y="13" width="2" height="2" fill="#524042"/>
+
+  <!-- Top-left bead: Coral Pink -->
+  <rect x="2" y="2" width="11" height="11" fill="#FF6B8A"/>
+  <rect x="3" y="3" width="4" height="2" fill="white" opacity="0.3"/>
+  <rect x="6" y="6" width="3" height="3" fill="#D4506E"/>
+
+  <!-- Top-right bead: Sunny Yellow -->
+  <rect x="15" y="2" width="11" height="11" fill="#FFD166"/>
+  <rect x="16" y="3" width="4" height="2" fill="white" opacity="0.3"/>
+  <rect x="19" y="6" width="3" height="3" fill="#D4AD44"/>
+
+  <!-- Bottom-left bead: Mint Green -->
+  <rect x="2" y="15" width="11" height="11" fill="#06D6A0"/>
+  <rect x="3" y="16" width="4" height="2" fill="white" opacity="0.3"/>
+  <rect x="6" y="19" width="3" height="3" fill="#05A87E"/>
+
+  <!-- Bottom-right bead: Sky Blue -->
+  <rect x="15" y="15" width="11" height="11" fill="#4D96FF"/>
+  <rect x="16" y="16" width="4" height="2" fill="white" opacity="0.3"/>
+  <rect x="19" y="19" width="3" height="3" fill="#3D78D4"/>
+</svg>

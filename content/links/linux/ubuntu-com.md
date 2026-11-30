@@ -3,7 +3,7 @@ name: Ubuntu
 url: https://ubuntu.com/
 open: new-tab
 tags: [Linux, 桌面, 服务器]
-logo: "https://th.bing.com/th/id/ODF.2JH2fJKOu2G4ZtofTgaVzQ?w=32&h=32&qlt=90&pcl=fffffa&o=6&pid=1.2"
+logo: attachments/logos/ubuntu-com.webp
 description: 适合桌面开发和服务器部署的 Linux 发行版。
 rss:
 permalink:

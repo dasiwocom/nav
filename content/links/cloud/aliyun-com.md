@@ -3,7 +3,7 @@ name: 阿里云
 url: https://www.aliyun.com/
 open: new-tab
 tags: [云服务, 部署]
-logo: "https://th.bing.com/th/id/ODF.gpxudFJNzksYwyy61feZTw?w=32&h=32&qlt=90&pcl=fffffa&o=6&pid=1.2"
+logo: attachments/logos/aliyun-com.webp
 description: 提供云服务器 ECS、对象存储 OSS 和托管数据库等服务。
 rss:
 permalink:

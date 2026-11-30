@@ -3,7 +3,7 @@ name: 腾讯云
 url: https://cloud.tencent.com/
 open: new-tab
 tags: [云服务, 部署]
-logo: "https://th.bing.com/th/id/ODF.blwCSthaKDXuMVeAMX_LFg?w=32&h=32&qlt=90&pcl=fffffa&o=6&pid=1.2"
+logo: attachments/logos/cloud-tencent-com.webp
 description: 提供云服务器、对象存储和数据库等云服务。
 rss:
 permalink:

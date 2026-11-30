@@ -3,7 +3,7 @@ name: Arch Linux
 url: https://archlinux.org/
 open: new-tab
 tags: [Linux, 滚动发行, ArchWiki]
-logo: "https://th.bing.com/th/id/ODF.JfOhQCszWN0ajTbYDNbSjA?w=32&h=32&qlt=90&pcl=fffffa&o=6&pid=1.2"
+logo: attachments/logos/archlinux-org.webp
 description: 轻量的滚动发行版，适合按需搭建和维护 Linux 系统。
 rss:
 permalink:

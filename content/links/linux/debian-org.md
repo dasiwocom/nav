@@ -3,7 +3,7 @@ name: Debian
 url: https://www.debian.org/
 open: new-tab
 tags: [Linux, 服务器, 开源]
-logo: "https://th.bing.com/th/id/ODF.8OAPhjIvinQ6JSa96sqTow?w=32&h=32&qlt=90&pcl=fffffa&o=6&pid=1.2"
+logo: attachments/logos/debian-org.webp
 description: 由社区维护的 Linux 发行版，提供稳定版和丰富的软件包。
 rss:
 permalink:

@@ -3,7 +3,7 @@ name: Obsidian
 url: https://obsidian.md/
 open: new-tab
 tags: [Markdown, 笔记]
-logo: "https://th.bing.com/th/id/ODF.rFFboU10Qlm53Wy0l-ctdQ?w=32&h=32&qlt=90&pcl=fffffa&o=6&pid=1.2"
+logo: attachments/logos/obsidian-md.svg
 description: 用本地 Markdown 文件管理笔记，并用双向链接串联资料。
 rss:
 permalink:
