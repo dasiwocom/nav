@@ -9,16 +9,33 @@ description: AlmaLinux 是社区拥有、永久免费的企业级 Linux，由 Al
 rss:
 permalink:
 
+
 ---
 
-## 为何诞生与如何治理
+## AlmaLinux 是什么？CentOS 停服后的稳定替代
 
-CentOS Linux 稳定版停止开发后，AlmaLinux 由 CloudLinux 发起并于 2021 年交由非营利的 AlmaLinux OS 基金会治理，承诺永久免费、社区主导。2023 年起其目标从下游重建 RHEL 调整为保持与 RHEL 二进制兼容，应用与内核模块可无缝运行。
+AlmaLinux 是一个社区拥有、永久免费的企业级 Linux 发行版，由 AlmaLinux OS 基金会治理，与 RHEL（Red Hat Enterprise Linux）保持二进制兼容。2020 年 CentOS Linux 宣布停止开发后，大量依赖其稳定性的用户需要出路，AlmaLinux 正是在这一背景下由 CloudLinux 发起并迅速捐赠给基金会的项目。
 
-## 迁移与安全工具
+## AlmaLinux 与 RHEL 二进制兼容意味着什么
 
-官网提供 almalinux-deploy 脚本，可将 CentOS 7/8 原地迁移为 AlmaLinux，跨大版本升级则用 ELevate 工具。安全方面提供 Errata 勘误、GPG 签名、OpenSCAP/OVAL 合规审计与 SBOM 软件物料清单，9.2 版还通过了 FIPS 140-3 认证。
+二进制兼容是 AlmaLinux 的核心卖点。它基于 RHEL 的公开源码重建，软件包版本、ABI 和系统调用行为与上游保持一致，因此为 RHEL 编译的商业软件、驱动和运维脚本通常可以直接在 AlmaLinux 上运行，无需重新编译。
 
-## 版本与镜像选择
+## AlmaLinux 支持哪些架构与云平台
 
-AlmaLinux 8 系列维护到 2029 年、9 系列到 2032 年，适合长期生产部署。官网提供 ISO、云镜像（AWS、Azure、GCP 等）、容器镜像、Vagrant 盒子及树莓派、WSL 版本，x86_64、aarch64、ppc64le、s390x 多架构覆盖。
+AlmaLinux 覆盖 x86_64 与 ARM64（aarch64）等主流架构，并提供大量云平台的官方镜像，包括 AWS、Azure、Google Cloud、阿里云等，同时也支持在虚拟化环境（如 VMware、KVM）中部署。官网的下载页按架构和用途分类，用户可按场景选择 DVD 镜像、最小安装镜像或云镜像。
+
+## AlmaLinux 怎么安装与首次配置
+
+上手流程与其他 RHEL 系发行版类似：从官网获取 ISO 镜像，制作启动 U 盘后安装，安装器提供图形界面和最小安装两种模式。服务器场景建议选择最小安装，减少不必要的软件包以降低攻击面。装好后第一件事通常是配置软件源并执行 dnf update，把系统更新到最新补丁；接着按需启用 EPEL 等第三方仓库获取更多软件。
+
+## AlmaLinux 与 Rocky Linux、CentOS Stream 的对比
+
+CentOS 停服后，AlmaLinux 与 Rocky Linux 成为两个最主要的替代选项。两者都以 1:1 兼容 RHEL 为目标、都免费且由社区治理，差异更多体现在治理模式、发布节奏和社区生态上，功能层面高度相似，实际选型常依据对特定工具链和社区的支持偏好。
+
+## 哪些场景最适合用 AlmaLinux
+
+AlmaLinux 的典型用户是需要长期稳定服务器系统的企业运维、托管服务商，以及从 CentOS 迁移的各类组织。它适合承载 Web 服务、数据库、中间件和内部业务系统，尤其适合那些依赖 RHEL 生态专有软件（如某些商业数据库、安全代理）的环境。
+
+## 使用 AlmaLinux 的注意事项
+
+需要注意，AlmaLinux 完全兼容 RHEL 不等于能获得 Red Hat 的官方技术支持，生产环境的关键系统仍需评估是否需要购买商业订阅作为兜底。其次，与所有滚动或定期更新的发行版一样，大版本升级前应阅读官方发行说明，备份数据并在测试环境验证。
