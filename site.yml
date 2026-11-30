@@ -6,8 +6,60 @@ description: 按分类浏览与搜索收藏的网站。
 # 列表顺序决定首页的分类顺序。
 categories:
   - id: notes
-    name: 笔记工具
+    name: 笔记软件
   - id: cloud
-    name: 云服务
+    name: 云计算
   - id: linux
-    name: Linux 发行版
+    name: 操作系统
+  - id: mirrors
+    name: 镜像站
+  - id: browsers
+    name: 浏览器
+  - id: email
+    name: 邮箱
+  - id: cloud-storage
+    name: 网盘
+  - id: online-tools
+    name: 在线工具
+  - id: capture
+    name: 录屏截图
+  - id: databases
+    name: 数据库
+  - id: languages
+    name: 编程语言
+  - id: editors
+    name: 代码编辑器
+  - id: wallpapers
+    name: 壁纸
+  - id: maps
+    name: 地图
+  - id: ai
+    name: 人工智能
+  - id: news
+    name: 新闻资讯
+  - id: music
+    name: 音乐
+  - id: messaging
+    name: 即时通讯
+  - id: app-stores
+    name: 应用商店
+  - id: image-hosting
+    name: 图床
+  - id: dictionaries
+    name: 词典
+  - id: virtualization
+    name: 虚拟机
+  - id: game-engines
+    name: 游戏引擎
+  - id: domains
+    name: 域名
+  - id: fonts
+    name: 字体
+  - id: icons
+    name: 图标
+  - id: education
+    name: 院校
+  - id: code-hosting
+    name: 代码托管
+  - id: misc
+    name: 未分类

@@ -3,8 +3,10 @@ export const escape = value => String(value ?? '').replace(/[&<>"']/g, char => e
 
 function logo(link) {
   const initial = escape(Array.from(link.name.trim())[0]);
-  const image = link.logo ? '<img src="' + escape(link.logo) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '';
-  return '<span class="logo' + (link.logo ? ' has-image' : '') + '" aria-hidden="true"><span>' + initial + '</span>' + image + '</span>';
+  const source = link.logo || '/images/default-link-logo.png';
+  const custom = link.logo ? ' data-custom-logo' : '';
+  const image = '<img src="' + escape(source) + '" alt="" loading="lazy" referrerpolicy="no-referrer"' + custom + '>';
+  return '<span class="logo has-image" aria-hidden="true"><span>' + initial + '</span>' + image + '</span>';
 }
 
 function external(link, label, iconOnly = false) {
@@ -47,7 +49,8 @@ export function page(site, title, content, home = false, description = site.desc
   const meta = description ? '<meta name="description" content="' + escape(description) + '">' : '';
   return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' +
     '<script>try{if(localStorage.getItem("linkssg-theme")==="dark")document.documentElement.dataset.theme="dark"}catch{}</script>' +
-    meta + '<title>' + escape(title) + ' · ' + siteName + '</title><link rel="stylesheet" href="/assets/site.css">' +
+    '<style>html{background:#f4f4f4;color-scheme:light}html[data-theme="dark"]{background:#262626;color-scheme:dark}</style>' +
+    meta + '<title>' + escape(title) + ' · ' + siteName + '</title><link rel="preload" as="image" href="/images/lucide/moon.svg"><link rel="preload" as="image" href="/images/lucide/sun.svg"><link rel="stylesheet" href="/assets/site.css">' +
     '<script src="/assets/site.js" defer></script></head><body id="top"><header class="top"><div class="top-inner">' +
     '<a class="brand" href="/" aria-label="' + siteName + ' 首页">' + siteName + '</a>' +
     '<button id="theme" type="button" aria-label="切换深浅色" title="切换深浅色"><span class="theme-icon" aria-hidden="true"></span></button></div></header>' +

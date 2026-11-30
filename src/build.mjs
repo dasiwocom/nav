@@ -205,15 +205,20 @@ async function build() {
     for (const file of ['site.css', 'site.js']) {
       await cp(join(root, 'src', file), join(assets, file), { force: false, errorOnExist: true });
     }
-    const cards = categories.flatMap(category => category.links.map(link => card(link, category))).join('');
+    const groups = categories.filter(category => category.links.length).map(category => {
+      const name = escape(category.name);
+      return '<section class="link-group" data-link-group="' + escape(category.id) + '">' +
+        '<div class="group-head"><h2>' + name + '</h2><a class="group-more" href="/?category=' +
+        encodeURIComponent(category.id) + '#links" aria-label="查看全部 ' + name + '">更多 <span aria-hidden="true">›</span></a></div>' +
+        '<div class="grid">' + category.links.map(link => card(link, category)).join('') + '</div></section>';
+    }).join('');
     const banner = '<section class="banner" aria-label="搜索导航"><div class="banner-inner">' +
 
-      '<label class="search"><span aria-hidden="true" class="search-icon"></span>' +
-      '<input id="search" type="search" aria-label="搜索链接" placeholder="搜索网站、标签或用途"></label></div></section>';
-    const results = '<div class="results"><div id="filter-state" hidden><span id="filter-label" role="status"></span>' +
-      '<button id="clear-filter" type="button">清除筛选</button></div>' +
-      '<p id="empty"' + (cards ? ' hidden' : '') + '>' + (cards ? '没找到匹配的链接。' : '还没有收藏。') +
-      '</p><div class="grid">' + cards + '</div></div>';
+      '<div class="search"><span aria-hidden="true" class="search-icon"></span>' +
+      '<input id="search" type="search" aria-label="搜索链接" placeholder="搜索网站、标签或用途"><button id="clear-filter" type="button" aria-label="清除筛选" title="清除筛选" hidden>×</button></div></div></section>';
+    const results = '<div class="results" id="links">' +
+      '<p id="empty"' + (groups ? ' hidden' : '') + '>' + (groups ? '没找到匹配的链接。' : '还没有收藏。') +
+      '</p>' + groups + '</div>';
     await writeFile(join(staging, 'index.html'), renderPage(basePath, site, homeTitle, banner + results, true), { flag: 'wx' });
     for (const category of categories) {
       for (const link of category.links) {
